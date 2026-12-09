@@ -1,7 +1,2 @@
 # LUMIEL
-
-Static corporate website — HTML5, CSS3, Vanilla JavaScript.
-
-Positioning: functional materials and visible-light photocatalyst technology. Marine, architecture and water treatment are application areas, not confirmed commercial products. No company history section. Publish only approved technical information.
-
-Run with any static HTTP server. GitHub Pages compatible. Contact endpoint, domain, official logo and approved copy pending.
+Static HTML/CSS/Vanilla JS corporate website. No build step. No history section. Marine, architecture and water treatment are application directions; commercial status must be approved. Draft copy, abstract CSS visuals and wordmark are provisional. Contact, official assets and domain pending. Run with a static HTTP server.
