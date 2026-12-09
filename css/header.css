@@ -1,0 +1,7 @@
+.header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid #e2e7eb}
+.nav{height:var(--header);display:flex;align-items:center;justify-content:space-between}
+.nav nav{display:flex;gap:clamp(18px,3vw,48px);align-items:center;font-weight:600}
+.nav a[aria-current=page]{color:var(--blue)}
+.menu{display:none}
+.skip{position:absolute;top:-100px}
+.skip:focus{top:0;z-index:20;background:white;padding:12px}
