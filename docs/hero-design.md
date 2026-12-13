@@ -1,0 +1,2 @@
+# D03 Hero
+Full-width optical concept illustration with light transmission and translucent faceted material. Original SVG vector artwork, not a photograph or scientific depiction of LUMIEL material. Preserve brand copy, shared content alignment, Pretendard -3% tracking, clear mobile text contrast and reduced-motion support. Existing subpage visual remains unchanged. Browser/device rendering still requires verification.
