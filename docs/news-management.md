@@ -1,0 +1,2 @@
+# News publishing
+Edit data/news.json and commit to main. The public JSON must contain only approved public content. Each entry: id (unique URL-safe string), title, category (notice/press/research), date (YYYY-MM-DD), summary (plain text), body (array of plain text paragraphs), published (true). Do not store confidential drafts in this public repository. The list sorts newest first, filters and searches, and displays nine entries per page. No fabricated news is included. No CMS or administrator login is implemented.
