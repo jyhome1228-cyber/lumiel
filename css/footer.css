@@ -12,12 +12,12 @@
 .footer-nav a { width: fit-content; min-height: 28px; }
 .footer-contact { padding-top: 4px; }
 .footer-contact p { color: #dce6ff; font-size: 13px; margin-bottom: 16px; }
-.footer-contact a { display: inline-block; color: var(--accent-light); font-size: 16px; font-weight: 600; padding-bottom: 8px; border-bottom: 1px solid #ffea8a70; }
+.footer-contact a { display: inline-block; color: white; font-size: 16px; font-weight: 600; padding-bottom: 8px; border-bottom: 1px solid #ffffff70; }
 .footer-bottom { display: flex; align-items: center; justify-content: space-between; gap: 16px; border-top: 1px solid #ffffff32; padding-top: 20px; color: #dce6ff; font-size: 13px; }
 .footer-bottom small { font-size: inherit; }
 .back-top { display: inline-flex; align-items: center; min-height: 36px; }
-.footer :focus-visible { outline-color: var(--accent); }
-@media (hover: hover) { .footer a:hover { color: var(--accent-light); } }
+.footer :focus-visible { outline-color: white; }
+@media (hover: hover) { .footer a:hover { color: var(--aqua); } }
 @media (max-width: 1000px) {
   .footer-main { grid-template-columns: 1.3fr 1fr; gap: 32px; }
   .footer-contact { grid-column: 1 / -1; }

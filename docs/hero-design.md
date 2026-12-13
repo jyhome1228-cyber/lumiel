@@ -1,5 +1,9 @@
-# Brand hero
+# Home hero and composition
 
-The current home hero uses the agreed cobalt blue and a restrained yellow light accent. The headline is limited to 48px on desktop and 40px on mobile. A local SVG concept graphic shows light meeting layered material, without favouring one application industry. The two main actions link to technology and company information. Three equal industry links go directly to the relevant application sections.
+The home hero uses the calmer #284F7C blue. The headline retains the prior scale (maximum 48px desktop, 40px mobile) and is white; main actions are a white button and a subtle outlined button. The headline is followed by explicit purifier-filter, marine-coating and building-material scope.
 
-`assets/images/home/hero-material.svg` is decorative, uses an empty alt text and does not imply a measured physical material structure. No continuous animation or scroll-driven rendering. The shared 1200×630 `og-lumiel.png` is based on this same visual direction.
+A local SVG concept graphic shows light meeting layered material. It is constrained to a column inside the 1440px content grid, so it remains adjacent to the copy on ultra-wide monitors. The visual is an abstract concept and does not represent measured material structure. It uses a small copper light motif and does not animate continuously.
+
+Three equally weighted hero links lead to the new Business page's #water, #marine and #architecture sections. The next home section makes these industries concrete with reference photos and brief application descriptions. The repeated company material image and duplicated home process cards have been removed.
+
+The 1200×630 Open Graph image follows the same blue/white/copper palette and the revised three-industry scope.

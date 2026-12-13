@@ -2,7 +2,7 @@
 .header { position: sticky; top: 0; z-index: 100; background: white; border-bottom: 1px solid var(--line); }
 .header .nav { height: var(--header); display: flex; align-items: center; justify-content: space-between; gap: 36px; }
 .header-logo { color: var(--blue); flex: none; }
-.header-logo::after { content: ''; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); align-self: flex-end; margin: 0 0 2px 4px; }
+.header-logo::after { content: ''; width: 5px; height: 5px; background: var(--accent); align-self: flex-end; margin: 0 0 2px 5px; }
 .header nav { display: flex; align-items: stretch; gap: clamp(24px, 3vw, 48px); height: 100%; }
 .header nav a { position: relative; display: flex; align-items: center; justify-content: center; min-height: 44px; white-space: nowrap; font-size: 15px; font-weight: 550; transition: color var(--ease); }
 .header nav a[aria-current='page'] { color: var(--blue); font-weight: 650; }
