@@ -1,1 +1,22 @@
-document.querySelectorAll('img[data-fallback]').forEach(img=>{const fallback=()=>{if(img.dataset.fallback){img.src=img.dataset.fallback;delete img.dataset.fallback;img.alt='산업 분야 개념 일러스트';}};img.addEventListener('error',fallback,{once:true});if(img.complete&&!img.naturalWidth)fallback()});
+(() => {
+  'use strict';
+  document.querySelectorAll('img[data-fallback]').forEach(image => {
+    const fallback = () => {
+      const source = image.dataset.fallback;
+      if (!source) return;
+      delete image.dataset.fallback;
+      image.src = source;
+      image.alt = '산업 분야 개념 일러스트';
+      const figure = image.closest('figure');
+      const caption = figure && figure.querySelector('figcaption');
+      if (caption) {
+        const label = caption.querySelector('span');
+        caption.replaceChildren();
+        if (label) caption.append(label);
+        caption.append(document.createTextNode('산업 분야 개념 이미지'));
+      }
+    };
+    image.addEventListener('error', fallback, { once: true });
+    if (image.complete && !image.naturalWidth) fallback();
+  });
+})();

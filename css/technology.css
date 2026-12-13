@@ -1,3 +1,46 @@
-.tech-hero{position:relative;isolation:isolate;overflow:hidden}.tech-hero::after{content:"";position:absolute;inset:0 0 0 40%;background:url('../assets/images/home/light.svg') right center/contain no-repeat;opacity:.55;z-index:-1}.tech-hero p:last-child{color:#dce9f0;margin-bottom:0}.tech-overview{align-items:center}.tech-lead{color:var(--blue);font-weight:650}.tech-figure{margin:0;background:#e6f1f5}.tech-figure img{width:100%;height:auto}.tech-figure figcaption{font-size:12px;padding:12px 16px;color:var(--muted)}.tech-process,.tech-research{background:var(--paper)}.tech-intro{max-width:680px}.tech-steps,.tech-focus{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--grid-gap);margin-top:32px}.tech-steps article{background:white;border:1px solid var(--line);padding:clamp(20px,3vw,36px)}.step-icon{width:72px;height:72px;color:var(--blue);margin-bottom:24px}.step-icon svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}.step-en,.tech-focus article span{display:block;font-size:14px;color:var(--blue);font-weight:650;margin-bottom:12px}.tech-steps article p,.tech-focus article p{margin-bottom:0}.tech-note{font-size:13px;color:var(--muted);margin:24px 0 0}.tech-focus article{border-top:2px solid var(--blue);padding:24px 0}.tech-rd-list div{padding:20px 0;border-bottom:1px solid #cbd8df;font-weight:550}.tech-rd-list div:first-child{border-top:1px solid #cbd8df}.tech-cta{display:flex;justify-content:space-between;align-items:center;gap:24px}.tech-actions{display:flex;gap:12px;flex-wrap:wrap;flex-shrink:0}.tech-cta p:last-child{margin-bottom:0}@media(max-width:1000px){.tech-cta{align-items:flex-start;flex-direction:column}}@media(max-width:760px){.tech-steps,.tech-focus{grid-template-columns:1fr}.tech-hero::after{opacity:.25;left:20%}.tech-actions{flex-shrink:1}}
-/* D05 photocatalytic mechanism */
-.photo-process{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:36px}.photo-process article{min-width:0;border-top:1px solid #a9c5d3;padding:20px 0}.photo-icon{background:#e7f1f5;aspect-ratio:4/3;display:grid;place-items:center;margin-bottom:20px}.photo-icon svg{width:76%;height:76%;font-family:var(--font)}.photo-process h3{font-size:21px;margin-bottom:12px}.photo-process p{font-size:15px;line-height:1.7;margin-bottom:0}.photo-process .photo-en{color:var(--blue);font-size:13px;font-weight:550;margin-bottom:6px}.tech-note{font-size:13px;color:var(--muted);margin:20px 0 0}.home-mechanism .split{align-items:end}.home-mechanism h2{margin-bottom:12px}.home-mechanism .tech-subtitle{margin-bottom:0}@media(max-width:1000px){.photo-process{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.photo-process{gap:16px}.photo-process h3{font-size:17px}.photo-process p{font-size:14px}.photo-process .photo-en{font-size:12px}.photo-icon{margin-bottom:12px}}
+/* Technology: explanatory content with a consistent, accessible reading rhythm. */
+.tech-overview{align-items:center}
+.tech-overview>div>p:last-child{color:var(--muted);max-width:50ch;margin-bottom:0}
+.tech-lead{color:var(--blue);font-size:16px;font-weight:600;margin-bottom:24px}
+.tech-figure{margin:0;background:var(--blue-soft);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.tech-figure img{width:100%;height:auto;aspect-ratio:4/3;object-fit:contain}
+.tech-figure figcaption{font-size:12px;padding:14px 20px;color:var(--muted);background:#fff;border-top:1px solid var(--line)}
+.tech-process{background:var(--paper)}
+.tech-section-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:32px}
+.tech-section-heading h2{margin-bottom:0}
+.tech-intro{max-width:48ch;color:var(--muted);margin-bottom:0}
+.tech-note{font-size:13px;color:var(--muted);margin:24px 0 0;max-width:108ch;line-height:1.75}
+.tech-focus{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--grid-gap);margin-top:36px}
+.tech-focus article{padding:30px;border:1px solid var(--line);border-radius:8px;background:#fff}
+.tech-focus article>span{display:block;font-size:13px;color:var(--blue);font-weight:600;margin-bottom:28px}
+.tech-focus h3{font-size:23px;margin-bottom:12px}
+.tech-focus article p{margin-bottom:0;color:var(--muted)}
+.tech-research{background:var(--blue-soft)}
+.tech-research .split>div:first-child>p:last-child{max-width:47ch;color:var(--muted);margin-bottom:0}
+.tech-rd-list>div{display:flex;align-items:center;gap:24px;padding:22px 0;border-bottom:1px solid #c9d6f3}
+.tech-rd-list>div:first-child{border-top:1px solid #c9d6f3}
+.tech-rd-list span{font-size:14px;font-weight:600;color:var(--blue);min-width:86px}
+.tech-rd-list p{font-size:16px;font-weight:500;margin:0}
+.search-faq{display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:clamp(36px,6vw,96px);align-items:start}
+.tech-faq-heading p:last-child{color:var(--muted);margin:0}
+.tech-faq-items{border-top:1px solid var(--line)}
+.tech-faq-items details{border-bottom:1px solid var(--line)}
+.tech-faq-items summary{position:relative;list-style:none;cursor:pointer;padding:24px 40px 24px 0;font-size:17px;font-weight:550;line-height:1.5;word-break:keep-all}
+.tech-faq-items summary::-webkit-details-marker{display:none}
+.tech-faq-items summary::after{content:"+";position:absolute;right:4px;top:50%;transform:translateY(-50%);font-size:25px;font-weight:400;color:var(--blue);line-height:1}
+.tech-faq-items details[open] summary::after{content:"−"}
+.tech-faq-items details[open] summary{color:var(--blue)}
+.tech-faq-items details>p{margin:0;padding:0 40px 24px 0;color:var(--muted);max-width:66ch;font-size:15px;line-height:1.85}
+.tech-faq-items summary:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
+.tech-cta-band{background:var(--blue);color:#fff}
+.tech-cta{display:flex;justify-content:space-between;align-items:center;gap:36px}
+.tech-cta h2{color:#fff;margin-bottom:12px}
+.tech-cta .eyebrow{color:#dce7ff}
+.tech-cta p:last-child{color:#e3ebff;margin-bottom:0}
+.tech-actions{display:flex;gap:12px;flex-wrap:wrap;flex-shrink:0}
+.tech-actions .button{margin:0}
+.tech-actions .tech-cta-secondary{background:transparent;border-color:#ffffff75;color:#fff}
+@media(hover:hover){.tech-faq-items summary:hover{color:var(--blue)}.tech-actions .tech-cta-secondary:hover{background:#fff;color:var(--blue);border-color:#fff}}
+@media(max-width:1100px){.tech-cta{align-items:flex-start;flex-direction:column}.tech-focus article{padding:24px}}
+@media(max-width:760px){.tech-section-heading{align-items:flex-start;flex-direction:column;gap:20px}.tech-intro br{display:none}.tech-focus,.search-faq{grid-template-columns:1fr}.tech-focus{gap:16px;margin-top:28px}.tech-focus article{padding:24px}.tech-focus article>span{margin-bottom:16px}.tech-figure figcaption{padding:12px 16px}.tech-rd-list>div{gap:16px;padding:20px 0}.tech-rd-list p{font-size:15px}.search-faq{gap:28px}.tech-faq-heading h2 br,.tech-faq-heading p br{display:none}.tech-faq-items summary{padding-block:21px;font-size:16px}.tech-faq-items details>p{padding-right:24px}.tech-actions{flex-shrink:1}.tech-cta{gap:28px}}
+@media(max-width:380px){.tech-rd-list>div{align-items:flex-start;flex-direction:column;gap:6px}.tech-actions{width:100%}.tech-actions .button{width:100%}}
