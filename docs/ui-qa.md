@@ -1,0 +1,2 @@
+# S10 responsive refinement
+Shared width 1440px; gutter 20–64px (16px below 360px). Compact headings, Korean word-aware wrapping, balanced headings, consistent section rhythm. Mobile navigation breakpoint 900px; page content single-column at 760px. Home application links target specific sections. No external libraries. Browser/device tests still required at widths 320, 375, 768, 900, 1024, 1440 and 1920; verify keyboard navigation, heading wraps, footer alignment, and news filtering. Official logo, typeface assets, photography and contact service pending.
