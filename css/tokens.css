@@ -1,6 +1,6 @@
 :root{
 --navy:#081b2e;--blue:#145c88;--aqua:#87c7d8;--ink:#152331;--muted:#51616e;--paper:#f4f6f8;--white:#fff;--line:#dce4e9;
---max:1440px;--gutter:clamp(20px,4.5vw,64px);--header:80px;--section:clamp(56px,6.5vw,104px);
+--max:1440px;--gutter:clamp(20px,4.5vw,64px);--header:88px;--section:clamp(56px,6.5vw,104px);
 --font:'Pretendard Variable',Pretendard,'Noto Sans KR',Arial,sans-serif;--tracking:-.03em;--body:16px;
 --heading-xl:clamp(30px,3vw,48px);--heading-lg:clamp(25px,2.35vw,36px);--heading-md:clamp(19px,1.5vw,24px);
 --space-1:8px;--space-2:16px;--space-3:24px;--space-4:32px;--space-5:48px;--grid-gap:clamp(20px,2vw,32px);--ease:180ms ease;
