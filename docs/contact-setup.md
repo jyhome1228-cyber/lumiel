@@ -1,0 +1,2 @@
+# Contact launch requirements
+The form is intentionally disabled. No personal data is stored or transmitted. Before enabling: confirm official contact details, select a secure submission service, implement server-side validation and abuse prevention, publish the actual privacy notice with collection purpose, fields, retention and refusal consequences, implement consent as required, test delivery and error handling. Never place service credentials in public GitHub source. Do not report success without confirmed server response.

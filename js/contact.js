@@ -1,0 +1,1 @@
+(()=>{const form=document.querySelector('#inquiry-form');if(!form)return;form.addEventListener('submit',e=>{e.preventDefault();document.querySelector('#contact-status').textContent='현재 온라인 문의 접수가 준비 중입니다. 전송되지 않았습니다.'});})();
