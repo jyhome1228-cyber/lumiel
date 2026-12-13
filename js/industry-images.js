@@ -1,0 +1,1 @@
+document.querySelectorAll('img[data-fallback]').forEach(img=>{const fallback=()=>{if(img.dataset.fallback){img.src=img.dataset.fallback;delete img.dataset.fallback;img.alt='산업 분야 개념 일러스트';}};img.addEventListener('error',fallback,{once:true});if(img.complete&&!img.naturalWidth)fallback()});
