@@ -5,6 +5,11 @@
       const source = image.dataset.fallback;
       if (!source) return;
       delete image.dataset.fallback;
+      // A responsive <source> otherwise keeps selecting the failed photograph.
+      const picture = image.closest('picture');
+      if (picture) picture.querySelectorAll('source').forEach(item => item.remove());
+      image.removeAttribute('srcset');
+      image.removeAttribute('sizes');
       image.src = source;
       image.alt = '산업 분야 개념 일러스트';
       const figure = image.closest('figure');

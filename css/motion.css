@@ -1,0 +1,84 @@
+/* Motion is optional: unenhanced HTML and the first viewport stay visible. */
+:root {
+  --motion-ease-out: cubic-bezier(.22, .61, .36, 1);
+  --motion-reveal-distance: 16px;
+  --motion-reveal-duration: 760ms;
+}
+
+[data-motion-image] { overflow: hidden; isolation: isolate; }
+[data-motion-image] > picture { display: block; }
+[data-motion-image] > img,
+[data-motion-image] > picture > img {
+  transform-origin: center;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .motion-ready [data-reveal][data-reveal-state="pending"] {
+    opacity: 0;
+    transform: translateY(var(--motion-reveal-distance));
+  }
+
+  .motion-ready [data-reveal][data-reveal-state="entering"] {
+    animation: lumiel-reveal var(--motion-reveal-duration) var(--motion-ease-out) var(--reveal-delay, 0ms) both;
+    will-change: opacity, transform;
+  }
+
+  .motion-ready [data-motion-image][data-image-state="entering"] > img,
+  .motion-ready [data-motion-image][data-image-state="entering"] > picture > img {
+    animation: lumiel-image-settle 900ms var(--motion-ease-out) both;
+    will-change: transform;
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    a [data-motion-image] > img,
+    a [data-motion-image] > picture > img,
+    a[data-motion-image] > img,
+    a[data-motion-image] > picture > img {
+      transition: transform 650ms var(--motion-ease-out);
+    }
+
+    a:hover [data-motion-image]:not([data-image-state="entering"]) > img,
+    a:hover [data-motion-image]:not([data-image-state="entering"]) > picture > img,
+    a[data-motion-image]:hover:not([data-image-state="entering"]) > img,
+    a[data-motion-image]:hover:not([data-image-state="entering"]) > picture > img {
+      transform: scale(1.025);
+    }
+  }
+}
+
+/* Keyboard and fragment navigation must never wait for an entrance. */
+.motion-ready [data-reveal]:focus-within,
+.motion-ready [data-reveal]:target {
+  opacity: 1;
+  transform: none;
+  animation: none;
+}
+
+@keyframes lumiel-reveal {
+  from { opacity: 0; transform: translateY(var(--motion-reveal-distance)); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes lumiel-image-settle {
+  from { transform: scale(1.03); }
+  to { transform: scale(1); }
+}
+
+@media (max-width: 760px) {
+  :root {
+    --motion-reveal-distance: 12px;
+    --motion-reveal-duration: 680ms;
+  }
+}
+
+@media (prefers-reduced-motion: reduce), print {
+  .motion-ready [data-reveal],
+  [data-motion-image] > img,
+  [data-motion-image] > picture > img {
+    opacity: 1 !important;
+    transform: none !important;
+    animation: none !important;
+    transition: none !important;
+    will-change: auto !important;
+  }
+}

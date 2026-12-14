@@ -1,0 +1,102 @@
+{
+  "created": "2026-12-14",
+  "kind": "AI-generated concept imagery",
+  "assets": [
+    {
+      "file": "assets/images/editorial/hero-light-surface-v2-640.webp",
+      "width": 640,
+      "height": 427,
+      "bytes": 10316,
+      "originalWidth": 1536,
+      "originalHeight": 1024
+    },
+    {
+      "file": "assets/images/editorial/hero-light-surface-v2-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "bytes": 67804,
+      "originalWidth": 1536,
+      "originalHeight": 1024
+    },
+    {
+      "file": "assets/images/editorial/material-surface-v2-640.webp",
+      "width": 640,
+      "height": 427,
+      "bytes": 18570,
+      "originalWidth": 1536,
+      "originalHeight": 1024
+    },
+    {
+      "file": "assets/images/editorial/material-surface-v2-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "bytes": 91132,
+      "originalWidth": 1536,
+      "originalHeight": 1024
+    },
+    {
+      "file": "assets/images/editorial/company-research-v2-640.webp",
+      "width": 640,
+      "height": 427,
+      "bytes": 16116,
+      "originalWidth": 1536,
+      "originalHeight": 1024
+    },
+    {
+      "file": "assets/images/editorial/company-research-v2-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "bytes": 46724,
+      "originalWidth": 1536,
+      "originalHeight": 1024
+    },
+    {
+      "file": "assets/images/editorial/water-filter-v2-640.webp",
+      "width": 640,
+      "height": 427,
+      "bytes": 21470,
+      "originalWidth": 1536,
+      "originalHeight": 1024
+    },
+    {
+      "file": "assets/images/editorial/water-filter-v2-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "bytes": 71398,
+      "originalWidth": 1536,
+      "originalHeight": 1024
+    },
+    {
+      "file": "assets/images/editorial/marine-surface-v2-640.webp",
+      "width": 640,
+      "height": 427,
+      "bytes": 16222,
+      "originalWidth": 1536,
+      "originalHeight": 1024
+    },
+    {
+      "file": "assets/images/editorial/marine-surface-v2-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "bytes": 62738,
+      "originalWidth": 1536,
+      "originalHeight": 1024
+    },
+    {
+      "file": "assets/images/editorial/architecture-surface-v2-640.webp",
+      "width": 640,
+      "height": 427,
+      "bytes": 70782,
+      "originalWidth": 1536,
+      "originalHeight": 1024
+    },
+    {
+      "file": "assets/images/editorial/architecture-surface-v2-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "bytes": 295872,
+      "originalWidth": 1536,
+      "originalHeight": 1024
+    }
+  ]
+}

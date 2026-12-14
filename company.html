@@ -13,8 +13,10 @@
 <link rel="stylesheet" href="css/company.css">
 <link rel="stylesheet" href="css/section-nav.css">
 <link rel="stylesheet" href="css/responsive.css">
+<link rel="stylesheet" href="css/visuals.css">
+<link rel="stylesheet" href="css/motion.css">
 <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
-<script defer src="js/common.js"></script><script defer src="js/navigation.js"></script><script defer src="js/section-navigation.js"></script><link rel="canonical" href="https://jyhome1228-cyber.github.io/lumiel/company.html">
+<script defer src="js/common.js"></script><script defer src="js/motion.js"></script><script defer src="js/navigation.js"></script><script defer src="js/section-navigation.js"></script><link rel="canonical" href="https://jyhome1228-cyber.github.io/lumiel/company.html">
 <meta name="robots" content="index,follow">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="LUMIEL">
@@ -36,7 +38,7 @@
 <a class="logo header-logo" href="index.html" aria-label="루미엘 홈">LUMIEL</a><button class="menu" type="button" aria-expanded="false" aria-controls="gnb" aria-label="메뉴 열기"><span></span><span></span></button><nav id="gnb" aria-label="주 메뉴"><a href="company.html" aria-current="page"><span>Company</span><span class="nav-ko">기업 소개</span></a><a href="technology.html"><span>Technology</span><span class="nav-ko">핵심 기술</span></a><a href="business.html"><span>Business</span><span class="nav-ko">사업 분야</span></a><a href="contact.html" class="nav-contact"><span>Contact</span><span class="nav-ko">문의하기</span></a></nav>
 </div></header>
 <main id="main" class="company">
-  <section class="subhero company-hero" aria-labelledby="company-title"><div class="wrap">
+  <section class="subhero company-hero has-visual" aria-labelledby="company-title"><div class="subhero-visual" aria-hidden="true"><picture><img src="assets/images/editorial/material-surface-v2-640.webp" width="640" height="427" alt="" decoding="async"></picture></div><div class="wrap">
     <p class="eyebrow">Company</p>
     <h1 id="company-title">산업의 경계를 넓히는 소재 연구.</h1>
     <p>빛과 소재의 상호작용에서 출발해, 다양한 산업의 활용 가능성을 살펴봅니다.</p>
@@ -45,38 +47,38 @@
     <a href="#overview">기업 개요</a><a href="#vision">미션·비전</a><a href="#research-values">연구 방향</a>
   </div></nav>
   <section id="overview" class="wrap section company-overview" aria-labelledby="company-overview-title">
-    <div class="company-editorial">
-      <div class="company-copy">
+    <div class="company-editorial" data-reveal-group>
+      <div class="company-copy" data-reveal>
         <p class="eyebrow">Who We Are</p>
         <h2 id="company-overview-title">빛을 이해하고,<br>소재의 쓰임을 넓힙니다.</h2>
         <p class="company-lead">루미엘은 가시광 반응형 광촉매를 기반으로<br class="company-desktop-break"> 기능성 소재 기술을 연구합니다.</p>
         <p>정수기 필터와 수처리 소재, 선박의 방오 코팅, 건축자재와 생활 공간의 표면까지. 산업마다 다른 오염 문제와 사용 조건을 살피며 소재의 적용 방향을 탐색합니다.</p>
         <a class="link" href="technology.html">기술적 접근 살펴보기</a>
       </div>
-      <figure class="company-visual"><img src="assets/images/company/material-study.svg" width="960" height="720" alt="빛과 층상 소재의 상호작용을 표현한 개념 그래픽" loading="lazy" decoding="async"><figcaption>Light &amp; Materials <span>소재 연구 개념 이미지</span></figcaption></figure>
+      <figure class="company-visual" data-reveal><div class="media-frame" data-motion-image><picture><source type="image/webp" srcset="assets/images/editorial/company-research-v2-640.webp 640w, assets/images/editorial/company-research-v2-1440.webp 1440w" sizes="(max-width: 760px) 92vw, (max-width: 1600px) 44vw, 680px"><img src="assets/images/editorial/company-research-v2-1440.webp" width="1440" height="960" alt="작업등 아래에서 소재 시편을 관찰하는 연구 콘셉트 이미지" loading="lazy" decoding="async"></picture></div><figcaption>Materials Research <span>AI 생성 연구 콘셉트 이미지</span></figcaption></figure>
     </div>
-    <div class="company-scope" aria-label="소재의 산업별 활용 방향">
+    <div class="company-scope" aria-label="소재의 산업별 활용 방향" data-reveal>
       <div><span>Water</span><p>정수기 필터·수처리 소재</p></div>
       <div><span>Marine</span><p>선박·해양 방오 코팅</p></div>
       <div><span>Built Environment</span><p>건축자재·방충망 등 기능성 표면</p></div>
     </div>
   </section>
   <section id="vision" class="company-direction-section section" aria-labelledby="company-direction-title"><div class="wrap">
-    <div class="company-section-heading"><p class="eyebrow">Mission &amp; Vision</p><h2 id="company-direction-title">소재의 가능성이<br>산업의 다음 선택이 되도록.</h2></div>
-    <div class="company-direction">
-      <article><span>Mission</span><h3>산업의 과제에서 출발합니다.</h3><p>빛에 반응하는 소재의 특성을 바탕으로, 표면 오염과 사용 환경의 요구에 대응할 수 있는 기술적 접근을 연구합니다.</p></article>
-      <article><span>Vision</span><h3>소재 기술의 쓰임을 넓혀갑니다.</h3><p>수처리, 해양, 건축 등 여러 분야의 적용 조건을 검토하며 산업에 적합한 기능성 소재 솔루션으로 발전해 나가고자 합니다.</p></article>
+    <div class="company-section-heading" data-reveal><p class="eyebrow">Mission &amp; Vision</p><h2 id="company-direction-title">소재의 가능성이<br>산업의 다음 선택이 되도록.</h2></div>
+    <div class="company-direction" data-reveal-group>
+      <article data-reveal><span>Mission</span><h3>산업의 과제에서 출발합니다.</h3><p>빛에 반응하는 소재의 특성을 바탕으로, 표면 오염과 사용 환경의 요구에 대응할 수 있는 기술적 접근을 연구합니다.</p></article>
+      <article data-reveal><span>Vision</span><h3>소재 기술의 쓰임을 넓혀갑니다.</h3><p>수처리, 해양, 건축 등 여러 분야의 적용 조건을 검토하며 산업에 적합한 기능성 소재 솔루션으로 발전해 나가고자 합니다.</p></article>
     </div>
   </div></section>
-  <section id="research-values" class="wrap section company-values" aria-labelledby="company-values-title">
-    <div class="company-values-heading"><p class="eyebrow">How We Think</p><h2 id="company-values-title">소재부터 사용 환경까지,<br>함께 고려합니다.</h2><p>새로운 기능의 가능성과 실제 적용에 필요한 조건을 연결하는 것이 루미엘 연구의 방향입니다.</p></div>
-    <dl class="company-value-list">
+  <section id="research-values" class="wrap section company-values" aria-labelledby="company-values-title" data-reveal-group>
+    <div class="company-values-heading" data-reveal><p class="eyebrow">How We Think</p><h2 id="company-values-title">소재부터 사용 환경까지,<br>함께 고려합니다.</h2><p>새로운 기능의 가능성과 실제 적용에 필요한 조건을 연결하는 것이 루미엘 연구의 방향입니다.</p></div>
+    <dl class="company-value-list" data-reveal>
       <div><dt>빛과 소재의 반응</dt><dd>광원의 종류와 빛이 도달하는 조건을 살피고, 소재의 반응 특성을 연구합니다.</dd></div>
       <div><dt>분야마다 다른 사용 조건</dt><dd>필터, 코팅, 건축자재 등 적용 형태에 따라 요구되는 기능과 내구성을 검토합니다.</dd></div>
       <div><dt>연구와 산업의 연결</dt><dd>기업·연구기관과의 기술 검토를 통해 적용 가능성과 후속 연구의 방향을 함께 모색합니다.</dd></div>
     </dl>
   </section>
-  <section class="company-cta-band"><div class="wrap company-cta">
+  <section class="company-cta-band"><div class="wrap company-cta" data-reveal>
     <div><p class="eyebrow">From Materials to Industry</p><h2>산업별로 달라지는 소재의 쓰임.</h2><p>정수기 필터, 선박, 건축자재의 적용 방향을 살펴보세요.</p></div>
     <a class="button dark" href="business.html">사업 분야 살펴보기</a>
   </div></section>

@@ -1,0 +1,48 @@
+/* Editorial photography: one visual role per subject, with responsive sources. */
+.media-frame { position: relative; overflow: hidden; background: var(--blue-soft); }
+.media-frame picture, .subhero-visual picture { display: block; width: 100%; height: 100%; }
+.media-frame img { width: 100%; height: auto; object-fit: cover; }
+.visual-note { margin: 22px 0 0; color: var(--muted); font-size: 12px; line-height: 1.7; }
+.subhero-visual { position: absolute; inset: 0 0 0 auto; width: 46%; overflow: hidden; opacity: .72; pointer-events: none; -webkit-mask-image: linear-gradient(90deg, transparent, #000 55%); mask-image: linear-gradient(90deg, transparent, #000 55%); }
+.subhero-visual img { width: 100%; height: 100%; object-fit: cover; object-position: 66% 50%; }
+.subhero.has-visual::before { z-index: 1; background: linear-gradient(90deg, transparent 55%, #edf2f726); }
+.subhero.has-visual .wrap { z-index: 2; }
+.hero-optics { background: #24496f; }
+.hero-grid { gap: clamp(32px, 4vw, 64px); }
+.hero-visual { max-width: none; padding-bottom: 0; }
+.hero-visual .media-frame { border-radius: 4px; background: #18334c; }
+.hero-visual img { aspect-ratio: 3/2; object-fit: cover; }
+.hero-visual figcaption { justify-content: space-between; gap: 12px; padding-top: 15px; font-size: 11px; }
+.hero-visual figcaption::before { content: none; }
+.hero-visual figcaption span + span { padding: 0; border: 0; }
+.company-visual img { aspect-ratio: 3/2; object-position: 58% 50%; }
+.home-company { align-items: center; }
+.home-company-visual { overflow: hidden; border-radius: 5px; border: 1px solid var(--line); }
+.home-company-visual img { aspect-ratio: 3/2; }
+.home-company-visual figcaption { padding: 12px 18px; font-size: 12px; color: var(--muted); background: var(--white); border-top: 1px solid var(--line); }
+.technology-visual img { aspect-ratio: 3/2; }
+.tech-context-image { margin-bottom: 24px; border-radius: 4px; overflow: hidden; }
+.tech-context-image img { aspect-ratio: 1.8; object-fit: cover; }
+.tech-contexts article { padding-top: 0; border-top: 0; }
+.tech-research-visual { margin-top: 30px; max-width: 560px; overflow: hidden; border-radius: 4px; }
+.tech-research-visual img { aspect-ratio: 2.2; object-position: 50% 45%; }
+.tech-research-visual figcaption { padding-top: 10px; font-size: 12px; color: var(--muted); }
+.business-figure img { aspect-ratio: 3/2; }
+.business-references .visual-note { margin-top: 8px; }
+@media (max-width: 1100px) {
+  .hero-grid { gap: 28px; }
+  .hero-visual figcaption { flex-wrap: wrap; gap: 2px 12px; }
+}
+@media (max-width: 760px) {
+  .subhero-visual { width: 52%; opacity: .24; }
+  .hero-grid { gap: 0; }
+  .hero-visual { width: 100%; max-width: 560px; margin: 28px auto 30px; padding: 0; }
+  .hero-visual img { aspect-ratio: 2; object-fit: cover; }
+  .hero-visual figcaption { margin: 0; padding-top: 11px; font-size: 10px; }
+  .company-visual img { aspect-ratio: 3/2; }
+  .tech-contexts { gap: 36px; }
+  .tech-context-image { margin-bottom: 20px; }
+  .tech-context-image img { aspect-ratio: 2; }
+  .tech-research-visual { max-width: none; margin-top: 24px; }
+  .visual-note { font-size: 11px; margin-top: 18px; }
+}
