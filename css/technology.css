@@ -66,3 +66,18 @@
 @media(max-width:760px){.tech-section-nav .wrap{gap:0;min-height:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}.tech-section-nav a{min-height:58px;justify-content:center;font-size:12px;text-align:center;padding-inline:4px;word-break:keep-all;line-height:1.45}.tech-section-heading{grid-template-columns:1fr;gap:20px}.tech-intro br{display:none}.tech-contexts{grid-template-columns:1fr;gap:26px;margin-top:32px}.tech-contexts article{padding-top:22px}.tech-contexts article>p:not(.tech-context-label){max-width:65ch;margin-bottom:18px}.tech-contexts article>span{padding-top:0;border:0}.tech-context-label{margin-bottom:8px}.tech-overview{grid-template-columns:1fr;gap:28px}.tech-figure{max-width:620px}.tech-figure figcaption{padding:11px 16px}.tech-mechanism{padding-top:30px;margin-top:36px}.tech-mechanism-steps svg{margin-bottom:12px}.tech-approach-list{margin-top:30px}.tech-approach-list article{grid-template-columns:1fr;gap:14px;padding:24px 0}.tech-approach-list h3{font-size:14px}.tech-approach-list h4{font-size:17px}.tech-rd-list>div{grid-template-columns:94px minmax(0,1fr);gap:18px;padding:20px 0}.tech-rd-list dd{font-size:14px}.search-faq{grid-template-columns:1fr;gap:28px}.tech-faq-items summary{padding-block:21px;font-size:16px}.tech-faq-items details>p{padding-right:24px}.tech-actions{flex-shrink:1}.tech-cta{gap:24px}.tech-cta-band{padding-block:40px}}
 @media(max-width:480px){.tech-mechanism-steps{grid-template-columns:1fr;gap:24px}.tech-mechanism-steps article{display:grid;grid-template-columns:64px minmax(0,1fr);column-gap:18px}.tech-mechanism-steps svg{width:64px;height:60px;grid-row:span 2;margin:0}.tech-mechanism-steps h4{margin-bottom:5px}.tech-mechanism-steps p{grid-column:2;max-width:none}.tech-mechanism>h3{font-size:19px}}
 @media(max-width:380px){.tech-rd-list>div{grid-template-columns:1fr;gap:5px}.tech-actions{width:100%}.tech-actions .button{width:100%}.tech-section-nav a{font-size:11px}}
+
+/* V04: sequential, restrained light-to-surface motion; no perpetual loop. */
+.tech-mechanism-steps[data-photocatalysis]{position:relative;isolation:isolate;}
+.tech-mechanism-steps[data-photocatalysis] article{position:relative;border-top:2px solid var(--line);padding-top:18px;}
+.tech-mechanism-steps[data-photocatalysis] article::before{content:'';position:absolute;top:-2px;left:0;width:100%;height:2px;background:var(--blue);transform:scaleX(0);transform-origin:left;}
+.tech-mechanism-steps[data-photocatalysis] svg{transition:none;}
+@media(prefers-reduced-motion:no-preference){
+  .tech-mechanism-steps.is-active article::before{animation:lumiel-track .55s cubic-bezier(.22,.61,.36,1) both;animation-delay:calc(var(--stage,0) * 320ms);}
+  .tech-mechanism-steps.is-active article svg{animation:lumiel-tech-settle .7s cubic-bezier(.22,.61,.36,1) both;animation-delay:calc(var(--stage,0) * 320ms);}
+  .tech-mechanism-steps.is-active article .tech-symbol-light{animation:lumiel-tech-light .5s ease-out both;animation-delay:calc(var(--stage,0) * 320ms + 180ms);}
+}
+@keyframes lumiel-track{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes lumiel-tech-settle{from{opacity:.55;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+@keyframes lumiel-tech-light{from{opacity:.35}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.tech-mechanism-steps[data-photocatalysis] article::before{transform:scaleX(1)}.tech-mechanism-steps[data-photocatalysis] article svg,.tech-mechanism-steps[data-photocatalysis] article .tech-symbol-light{animation:none!important}}
