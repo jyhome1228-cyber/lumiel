@@ -46,3 +46,23 @@
   .tech-research-visual { max-width: none; margin-top: 24px; }
   .visual-note { font-size: 11px; margin-top: 18px; }
 }
+
+/* Editorial refinement: balanced content, readable banners and consistent crops. */
+.subhero.has-visual { position: relative; overflow: hidden; }
+.subhero.has-visual .wrap { position: relative; }
+.subhero.has-visual h1, .subhero.has-visual .wrap > p:last-child { position: relative; max-width: 65%; word-break: keep-all; }
+.company-editorial { grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: clamp(32px,5vw,72px); }
+.company-overview { padding-top: clamp(48px,5vw,80px); }
+.company-copy p { max-width: 56ch; word-break: keep-all; }
+.company-copy h2 { line-height: 1.42; }
+.company-visual, .home-company-visual, .technology-visual, .industry-image, .tech-context-image { border-radius: 8px; }
+.company-visual figcaption, .home-company-visual figcaption, .technology-visual figcaption { line-height: 1.6; }
+.business-industry-copy p, .tech-contexts article p, .industry-copy p { word-break: keep-all; overflow-wrap: anywhere; }
+@media (max-width: 760px) {
+  .company-editorial { grid-template-columns: 1fr; gap: 28px; }
+  .company-overview { padding-top: 36px; }
+  .subhero.has-visual h1, .subhero.has-visual .wrap > p:last-child { max-width: 100%; }
+  .subhero-visual { opacity: .15; }
+  .company-copy h2 { line-height: 1.4; }
+  .hero-visual img { aspect-ratio: 3/2; }
+}
