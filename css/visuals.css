@@ -66,3 +66,8 @@
   .company-copy h2 { line-height: 1.4; }
   .hero-visual img { aspect-ratio: 3/2; }
 }
+
+/* V03 distinct, non-documentary editorial banner artwork */
+.subhero-visual{width:min(50%,760px);opacity:.43;-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 48%);mask-image:linear-gradient(90deg,transparent 0%,#000 48%)}
+.subhero-visual img{object-fit:cover;object-position:center}
+@media(max-width:760px){.subhero-visual{width:75%;opacity:.14;mask-image:linear-gradient(90deg,transparent,#000 65%);-webkit-mask-image:linear-gradient(90deg,transparent,#000 65%)}}
