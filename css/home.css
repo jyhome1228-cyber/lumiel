@@ -119,3 +119,37 @@
   .hero-industries strong { font-size: 11px; }
   .technology-path h3 { font-size: 15px; }
 }
+
+
+/* V05 / Motion direction: one quiet pass of light, never a perpetual loop. */
+.hero-optics .hero-visual .media-frame{position:relative;isolation:isolate}
+.hero-optics .hero-visual .media-frame::after{
+ content:"";position:absolute;inset:-15% -50%;pointer-events:none;
+ background:linear-gradient(105deg,transparent 38%,rgba(213,234,247,.035) 45%,rgba(238,248,255,.19) 50%,rgba(213,234,247,.035) 55%,transparent 62%);
+ opacity:0;transform:translateX(-70%) skewX(-9deg);
+}
+@media(prefers-reduced-motion:no-preference){
+ .hero-optics .hero-visual .media-frame::after{animation:lumiel-light-crossing 2600ms cubic-bezier(.22,.61,.36,1) 450ms 1 both}
+}
+@keyframes lumiel-light-crossing{
+ 0%{opacity:0;transform:translateX(-70%) skewX(-9deg)}
+ 20%{opacity:.7}
+ 65%{opacity:.75}
+ 100%{opacity:0;transform:translateX(70%) skewX(-9deg)}
+}
+/* Industry cards react only to intentional interaction, without auto-slides. */
+.applications-home .application>a{position:relative}
+.applications-home .industry-image{position:relative;isolation:isolate}
+.applications-home .industry-image::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,transparent 65%,rgba(17,45,72,.14));opacity:.2;transition:opacity 420ms cubic-bezier(.22,.61,.36,1)}
+.applications-home .industry-more{position:relative;transition:color 250ms ease,border-color 250ms ease}
+.applications-home .industry-more::after{content:" ↗";display:inline-block;transition:transform 350ms cubic-bezier(.22,.61,.36,1)}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+ .applications-home .application>a:hover .industry-image::after{opacity:.72}
+ .applications-home .application>a:hover .industry-more::after{transform:translate(3px,-3px)}
+}
+.applications-home .application>a:focus-visible .industry-more{color:var(--blue);border-color:var(--blue)}
+/* No animation is necessary for mobile tapping or reduced motion. */
+@media(prefers-reduced-motion:reduce){
+ .hero-optics .hero-visual .media-frame::after{display:none;animation:none}
+ .applications-home .industry-image::after,.applications-home .industry-more::after{transition:none}
+}
