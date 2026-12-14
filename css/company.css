@@ -39,3 +39,21 @@
 @media(max-width:1000px){.company-desktop-break{display:none}.company-visual figcaption{flex-wrap:wrap;gap:4px}.company-scope>div{padding-inline:20px}}
 @media(max-width:760px){.company-section-nav .wrap{gap:28px}.company-section-nav a{min-height:54px}.company-editorial,.company-direction,.company-values{grid-template-columns:1fr}.company-editorial,.company-values{gap:32px}.company-copy .company-lead{font-size:17px}.company-visual figcaption{padding:12px 16px}.company-scope{margin-top:30px;grid-template-columns:1fr}.company-scope>div,.company-scope>div:first-child{display:flex;align-items:baseline;gap:16px;justify-content:space-between;padding:17px 0;border-left:0;border-bottom:1px solid var(--line)}.company-scope>div:last-child{border-bottom:0}.company-scope span{margin:0;flex:none;font-size:11px}.company-scope p{font-size:14px;text-align:right}.company-direction{margin-top:28px;gap:16px}.company-direction article{padding:28px}.company-value-list dt{font-size:17px}.company-value-list dd{font-size:15px}.company-cta{flex-direction:column;align-items:flex-start;gap:24px;padding-block:36px}}
 @media(max-width:380px){.company-section-nav .wrap{gap:22px}.company-scope>div,.company-scope>div:first-child{display:block}.company-scope span{margin-bottom:6px}.company-scope p{text-align:left}.company-direction article{padding:24px}}
+
+/* V07 - Mission, vision and research direction: light editorial treatment */
+.company-direction-editorial{gap:clamp(20px,3.5vw,48px);margin-top:38px}
+.company-direction-editorial article{background:transparent;border:0;border-top:2px solid var(--blue);border-radius:0;padding:30px 0 14px}
+.company-direction-editorial .direction-heading{display:flex;align-items:start;justify-content:space-between;gap:16px;margin-bottom:28px}
+.company-direction-editorial .direction-heading span{font-size:14px;font-weight:650;color:var(--blue);letter-spacing:-.03em}
+.company-direction-editorial .direction-heading svg{width:64px;height:64px;color:var(--blue);opacity:.72;flex:none}
+.company-direction-editorial article h3{font-size:clamp(22px,2vw,28px);line-height:1.4;max-width:22ch}
+.company-direction-editorial article p{max-width:52ch;line-height:1.8}
+.company-research-detail{min-width:0}
+.research-visual{background:var(--blue-soft);border:1px solid var(--line);border-radius:6px;padding:18px 26px;margin-bottom:24px;overflow:hidden}
+.research-visual svg{display:block;width:100%;height:auto}
+.company-value-list>div{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1.38fr);gap:18px;padding:23px 0;align-items:baseline}
+.company-value-list dt{font-size:16px;margin:0;color:var(--ink)}
+.company-value-list dd{font-size:15px;line-height:1.8;color:var(--muted)}
+.company-research-note{font-size:12px;line-height:1.7;color:var(--muted);margin:16px 0 0}
+@media(max-width:900px){.company-value-list>div{grid-template-columns:1fr;gap:9px}.company-direction-editorial .direction-heading svg{width:52px;height:52px}}
+@media(max-width:760px){.company-direction-editorial article{padding:22px 0}.company-direction-editorial .direction-heading{margin-bottom:15px}.research-visual{padding:10px 12px}.company-value-list dt{font-size:16px}.company-value-list dd{font-size:14px}}
