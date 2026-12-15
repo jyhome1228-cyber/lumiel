@@ -237,6 +237,46 @@
       "originalHeight": 1024,
       "created": "2026-12-15",
       "usage": "Business page; AI-generated generic application environment, not actual product or installation"
+    },
+    {
+      "file": "assets/images/editorial/hero-material-v12-640.webp",
+      "width": 640,
+      "height": 427,
+      "bytes": 9502,
+      "originalWidth": 1536,
+      "originalHeight": 1024,
+      "created": "2026-12-15",
+      "usage": "Homepage; AI-generated general research material or laboratory concept, not an actual LUMIEL product, facility or experimental result"
+    },
+    {
+      "file": "assets/images/editorial/hero-material-v12-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "bytes": 40884,
+      "originalWidth": 1536,
+      "originalHeight": 1024,
+      "created": "2026-12-15",
+      "usage": "Homepage; AI-generated general research material or laboratory concept, not an actual LUMIEL product, facility or experimental result"
+    },
+    {
+      "file": "assets/images/editorial/company-lab-v12-640.webp",
+      "width": 640,
+      "height": 427,
+      "bytes": 24772,
+      "originalWidth": 1536,
+      "originalHeight": 1024,
+      "created": "2026-12-15",
+      "usage": "Homepage; AI-generated general research material or laboratory concept, not an actual LUMIEL product, facility or experimental result"
+    },
+    {
+      "file": "assets/images/editorial/company-lab-v12-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "bytes": 89892,
+      "originalWidth": 1536,
+      "originalHeight": 1024,
+      "created": "2026-12-15",
+      "usage": "Homepage; AI-generated general research material or laboratory concept, not an actual LUMIEL product, facility or experimental result"
     }
   ],
   "updated": "2026-12-15"
