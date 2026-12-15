@@ -177,6 +177,66 @@
       "originalHeight": 1024,
       "created": "2026-12-15",
       "usage": "Technology page only; AI-generated conceptual imagery, not actual facility, product, or test result"
+    },
+    {
+      "file": "assets/images/editorial/water-application-v11-640.webp",
+      "width": 640,
+      "height": 427,
+      "bytes": 30686,
+      "originalWidth": 1536,
+      "originalHeight": 1024,
+      "created": "2026-12-15",
+      "usage": "Business page; AI-generated generic application environment, not actual product or installation"
+    },
+    {
+      "file": "assets/images/editorial/water-application-v11-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "bytes": 101340,
+      "originalWidth": 1536,
+      "originalHeight": 1024,
+      "created": "2026-12-15",
+      "usage": "Business page; AI-generated generic application environment, not actual product or installation"
+    },
+    {
+      "file": "assets/images/editorial/marine-application-v11-640.webp",
+      "width": 640,
+      "height": 427,
+      "bytes": 22648,
+      "originalWidth": 1536,
+      "originalHeight": 1024,
+      "created": "2026-12-15",
+      "usage": "Business page; AI-generated generic application environment, not actual product or installation"
+    },
+    {
+      "file": "assets/images/editorial/marine-application-v11-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "bytes": 95638,
+      "originalWidth": 1536,
+      "originalHeight": 1024,
+      "created": "2026-12-15",
+      "usage": "Business page; AI-generated generic application environment, not actual product or installation"
+    },
+    {
+      "file": "assets/images/editorial/architecture-application-v11-640.webp",
+      "width": 640,
+      "height": 427,
+      "bytes": 55468,
+      "originalWidth": 1536,
+      "originalHeight": 1024,
+      "created": "2026-12-15",
+      "usage": "Business page; AI-generated generic application environment, not actual product or installation"
+    },
+    {
+      "file": "assets/images/editorial/architecture-application-v11-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "bytes": 295048,
+      "originalWidth": 1536,
+      "originalHeight": 1024,
+      "created": "2026-12-15",
+      "usage": "Business page; AI-generated generic application environment, not actual product or installation"
     }
   ],
   "updated": "2026-12-15"
