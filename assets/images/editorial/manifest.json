@@ -97,6 +97,87 @@
       "bytes": 295872,
       "originalWidth": 1536,
       "originalHeight": 1024
+    },
+    {
+      "file": "assets/images/editorial/research-light-coupons-v10-640.webp",
+      "width": 640,
+      "height": 427,
+      "bytes": 12458,
+      "originalWidth": 1536,
+      "originalHeight": 1024,
+      "created": "2026-12-15",
+      "usage": "Technology page only; AI-generated conceptual imagery, not actual facility, product, or test result"
+    },
+    {
+      "file": "assets/images/editorial/research-light-coupons-v10-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "bytes": 44038,
+      "originalWidth": 1536,
+      "originalHeight": 1024,
+      "created": "2026-12-15",
+      "usage": "Technology page only; AI-generated conceptual imagery, not actual facility, product, or test result"
+    },
+    {
+      "file": "assets/images/editorial/water-filter-detail-v10-640.webp",
+      "width": 640,
+      "height": 427,
+      "bytes": 21426,
+      "originalWidth": 1536,
+      "originalHeight": 1024,
+      "created": "2026-12-15",
+      "usage": "Technology page only; AI-generated conceptual imagery, not actual facility, product, or test result"
+    },
+    {
+      "file": "assets/images/editorial/water-filter-detail-v10-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "bytes": 94496,
+      "originalWidth": 1536,
+      "originalHeight": 1024,
+      "created": "2026-12-15",
+      "usage": "Technology page only; AI-generated conceptual imagery, not actual facility, product, or test result"
+    },
+    {
+      "file": "assets/images/editorial/marine-coating-detail-v10-640.webp",
+      "width": 640,
+      "height": 427,
+      "bytes": 23382,
+      "originalWidth": 1536,
+      "originalHeight": 1024,
+      "created": "2026-12-15",
+      "usage": "Technology page only; AI-generated conceptual imagery, not actual facility, product, or test result"
+    },
+    {
+      "file": "assets/images/editorial/marine-coating-detail-v10-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "bytes": 104290,
+      "originalWidth": 1536,
+      "originalHeight": 1024,
+      "created": "2026-12-15",
+      "usage": "Technology page only; AI-generated conceptual imagery, not actual facility, product, or test result"
+    },
+    {
+      "file": "assets/images/editorial/architecture-material-detail-v10-640.webp",
+      "width": 640,
+      "height": 427,
+      "bytes": 57718,
+      "originalWidth": 1536,
+      "originalHeight": 1024,
+      "created": "2026-12-15",
+      "usage": "Technology page only; AI-generated conceptual imagery, not actual facility, product, or test result"
+    },
+    {
+      "file": "assets/images/editorial/architecture-material-detail-v10-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "bytes": 199042,
+      "originalWidth": 1536,
+      "originalHeight": 1024,
+      "created": "2026-12-15",
+      "usage": "Technology page only; AI-generated conceptual imagery, not actual facility, product, or test result"
     }
-  ]
+  ],
+  "updated": "2026-12-15"
 }
