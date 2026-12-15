@@ -57,7 +57,6 @@
 .partnership-home p:last-child{color:var(--muted);margin-bottom:0;font-size:15px}
 .partnership-home .button{flex-shrink:0}
 @media(hover:hover){.hero-secondary:hover{border-color:white;background:#ffffff15}.application>a:hover .industry-more{border-color:var(--blue);color:var(--blue-dark)}}
-@media(max-width:1439px){.home .industry-copy br.copy-break{display:none}}
 @media(max-width:1100px){
   .hero-stage{min-height:510px}
   .hero-content{padding-block:76px 94px}
@@ -112,3 +111,11 @@
 }
 @media(max-width:380px){.hero-actions{gap:8px}.hero-actions .button,.hero-secondary{padding-inline:12px;font-size:13px}}
 @media(prefers-reduced-motion:reduce){.hero-stage-image img{animation:none}}
+
+/* Keep scroll entry subtle and immediately readable; motion.css still manages timing. */
+@media(prefers-reduced-motion:no-preference){
+  .motion-ready .home [data-reveal][data-reveal-state="pending"]{opacity:1;transform:translateY(6px)}
+  .motion-ready .home [data-reveal][data-reveal-state="entering"]{animation-name:home-reveal}
+  @keyframes home-reveal{from{opacity:1;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+  .motion-ready .home [data-reveal]:focus-within,.motion-ready .home [data-reveal]:target{opacity:1;transform:none;animation:none}
+}
