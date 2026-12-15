@@ -142,14 +142,33 @@
 .applications-home .industry-image{position:relative;isolation:isolate}
 .applications-home .industry-image::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,transparent 65%,rgba(17,45,72,.14));opacity:.2;transition:opacity 420ms cubic-bezier(.22,.61,.36,1)}
 .applications-home .industry-more{position:relative;transition:color 250ms ease,border-color 250ms ease}
-.applications-home .industry-more::after{content:" ↗";display:inline-block;transition:transform 350ms cubic-bezier(.22,.61,.36,1)}
 @media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
  .applications-home .application>a:hover .industry-image::after{opacity:.72}
- .applications-home .application>a:hover .industry-more::after{transform:translate(3px,-3px)}
 }
 .applications-home .application>a:focus-visible .industry-more{color:var(--blue);border-color:var(--blue)}
 /* No animation is necessary for mobile tapping or reduced motion. */
 @media(prefers-reduced-motion:reduce){
  .hero-optics .hero-visual .media-frame::after{display:none;animation:none}
- .applications-home .industry-image::after,.applications-home .industry-more::after{transition:none}
+ .applications-home .industry-image::after{transition:none}
+}
+
+/* V09: tablet cards keep photographs and copy side by side instead of squeezing three columns. */
+@media (min-width: 761px) and (max-width: 1000px) {
+  .applications-home .cards { grid-template-columns: 1fr; gap: 30px; }
+  .applications-home .application > a { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); align-items: center; gap: 28px; }
+  .industry-copy { padding-top: 0; }
+  .industry-copy > p:not(.industry-label) { max-width: none; }
+  .industry-targets { margin-bottom: 16px; }
+}
+@media (max-width: 480px) {
+  .hero-industries { grid-template-columns: 1fr; }
+  .hero-industries a { min-height: 52px; flex-direction: row; align-items: center; justify-content: space-between; padding: 14px 0 !important; text-align: left; gap: 12px; }
+  .hero-industries a + a { border-left: 0; border-top: 1px solid #ffffff32; }
+  .hero-industries strong { font-size: 13px; text-align: right; }
+  .hero-industry-en { font-size: 11px; }
+  .technology-path { grid-template-columns: 1fr; }
+  .technology-path > div, .technology-path > div + div { padding: 16px 0; border-left: 0; }
+  .technology-path > div + div { border-top: 1px solid var(--line); }
+  .technology-path h3 { font-size: 18px; }
+  .technology-path p { font-size: 14px; }
 }

@@ -72,7 +72,7 @@
 
   const inViewport = element => {
     const box = element.getBoundingClientRect();
-    return box.bottom > 0 && box.top < window.innerHeight + 24 && box.width > 0 && box.height > 0;
+    return box.bottom > 0 && box.top < window.innerHeight + 120 && box.width > 0 && box.height > 0;
   };
 
   const settleImage = (host, immediate = false) => {
@@ -91,7 +91,7 @@
       imageHandled.add(host);
       if (!active || !image.naturalWidth || !inViewport(host)) return;
       host.dataset.imageState = 'entering';
-      timers.set(host, window.setTimeout(() => finishImage(host), 1000));
+      timers.set(host, window.setTimeout(() => finishImage(host), 700));
     });
 
     if (image.complete) play();
@@ -112,7 +112,7 @@
     if (element.dataset.revealState === 'pending' && !immediate && active && !document.hidden) {
       element.style.setProperty('--reveal-delay', `${delay}ms`);
       element.dataset.revealState = 'entering';
-      timers.set(element, window.setTimeout(() => finishReveal(element), 860 + delay));
+      timers.set(element, window.setTimeout(() => finishReveal(element), 540 + delay));
     } else if (immediate || element.dataset.revealState !== 'entering') {
       finishReveal(element);
     }
@@ -152,7 +152,7 @@
         if (!target.hasAttribute('data-reveal')) return;
         const group = target.closest('[data-reveal-group]');
         const count = groupCounts.get(group) || 0;
-        const delay = group && window.innerWidth > 760 ? Math.min(count * 75, 225) : 0;
+        const delay = group && window.innerWidth > 760 ? Math.min(count * 40, 120) : 0;
         if (group) groupCounts.set(group, count + 1);
         reveal(target, delay);
       });
@@ -162,13 +162,13 @@
         unobserve(target);
         settleImage(target);
       });
-    }), { rootMargin: '0px 0px 24px 0px', threshold: 0 });
+    }), { rootMargin: '0px 0px 120px 0px', threshold: 0 });
 
     active = true;
     reveals.forEach(element => {
       const nested = element.parentElement && element.parentElement.closest('[data-reveal]');
       // Never re-hide content that is already visible, above the viewport, or nested.
-      if (nested || element.getBoundingClientRect().top < window.innerHeight + 24) {
+      if (nested || element.getBoundingClientRect().top < window.innerHeight + 120) {
         finishReveal(element);
       } else {
         element.dataset.revealState = 'pending';

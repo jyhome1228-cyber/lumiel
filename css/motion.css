@@ -1,8 +1,8 @@
 /* Motion is optional: unenhanced HTML and the first viewport stay visible. */
 :root {
   --motion-ease-out: cubic-bezier(.22, .61, .36, 1);
-  --motion-reveal-distance: 16px;
-  --motion-reveal-duration: 760ms;
+  --motion-reveal-distance: 10px;
+  --motion-reveal-duration: 440ms;
 }
 
 [data-motion-image] { overflow: hidden; isolation: isolate; }
@@ -14,7 +14,7 @@
 
 @media (prefers-reduced-motion: no-preference) {
   .motion-ready [data-reveal][data-reveal-state="pending"] {
-    opacity: 0;
+    opacity: .72;
     transform: translateY(var(--motion-reveal-distance));
   }
 
@@ -25,7 +25,7 @@
 
   .motion-ready [data-motion-image][data-image-state="entering"] > img,
   .motion-ready [data-motion-image][data-image-state="entering"] > picture > img {
-    animation: lumiel-image-settle 900ms var(--motion-ease-out) both;
+    animation: lumiel-image-settle 600ms var(--motion-ease-out) both;
     will-change: transform;
   }
 
@@ -55,7 +55,7 @@
 }
 
 @keyframes lumiel-reveal {
-  from { opacity: 0; transform: translateY(var(--motion-reveal-distance)); }
+  from { opacity: .72; transform: translateY(var(--motion-reveal-distance)); }
   to { opacity: 1; transform: translateY(0); }
 }
 
@@ -66,8 +66,8 @@
 
 @media (max-width: 760px) {
   :root {
-    --motion-reveal-distance: 12px;
-    --motion-reveal-duration: 680ms;
+    --motion-reveal-distance: 7px;
+    --motion-reveal-duration: 360ms;
   }
 }
 

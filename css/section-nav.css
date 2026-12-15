@@ -5,7 +5,8 @@ html:has(.section-nav) { scroll-padding-top: calc(var(--header) + var(--section-
 .section-nav a { display: flex; justify-content: center; align-items: center; min-height: 64px; padding: 10px 0; margin: 0 0 -1px; border-bottom: 2px solid transparent; font-size: 14px; font-weight: 550; line-height: 1.5; color: var(--muted); transition: color var(--ease), border-color var(--ease); }
 .section-nav a[aria-current='location'] { color: var(--blue); border-bottom-color: var(--blue); }
 .section-nav a:focus-visible { outline-offset: -4px; }
-@media (hover:hover) { .section-nav a:hover { color: var(--blue); border-bottom-color: var(--blue); } }
+@media (hover:hover) { .section-nav a:not([aria-current='location']):hover { color: var(--blue); border-bottom-color: transparent; } }
+.company-section-nav, .contact-section-nav { --section-nav-count: 3; }
 @media (max-width:760px) {
   .section-nav .wrap { width: min(calc(100% - 2 * var(--gutter)), var(--max)); display: grid; grid-template-columns: repeat(var(--section-nav-count, 4), minmax(0, 1fr)); gap: 0; min-height: 58px; }
   .section-nav a { font-size: 12px; min-height: 58px; padding: 12px 4px; text-align: center; word-break: keep-all; line-height: 1.4; }
