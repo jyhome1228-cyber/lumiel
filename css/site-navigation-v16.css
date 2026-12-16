@@ -1,7 +1,7 @@
 /* Shared v16 navigation refinement: native smooth anchors and consistent brand mark. */
 html{scroll-behavior:smooth}
-.header .header-logo img{width:180px;height:auto;max-height:46px;object-fit:contain}
-.footer .logo img{width:188px;height:auto}
+.header .header-logo img{width:136px;height:auto;max-height:34px;object-fit:contain}
+.footer .logo img{width:150px;height:auto}
 .header nav{gap:clamp(20px,2.6vw,42px)}
 .header nav a:not(.nav-contact)::after{transition:transform 260ms cubic-bezier(.2,.65,.3,1)}
 .section-nav a{position:relative;border-bottom:3px solid transparent;transition:color 220ms ease}
@@ -13,6 +13,6 @@ html{scroll-behavior:smooth}
 .news-page .news-empty{border-radius:3px}
 .news-page .news-heading input,.news-page .news-heading button,.news-page .news-pagination button{border-radius:3px}
 @media(max-width:1150px){.header .nav{gap:24px}.header nav{gap:clamp(18px,2.4vw,29px)}}
-@media(max-width:900px){.header .nav{gap:12px}.header .header-logo img{width:150px;max-height:37px}.js .header nav{gap:0}}
-@media(max-width:760px){.footer .logo img{width:164px}.section-nav a::after{left:7px;right:7px}.news-page .subhero{padding:48px 0}}
+@media(max-width:900px){.header .nav{gap:12px}.header .header-logo img{width:120px;max-height:30px}.js .header nav{gap:0}}
+@media(max-width:760px){.footer .logo img{width:138px}.section-nav a::after{left:7px;right:7px}.news-page .subhero{padding:48px 0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.section-nav a::after,.header nav a:not(.nav-contact)::after{transition:none}}
