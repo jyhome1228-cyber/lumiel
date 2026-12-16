@@ -1,0 +1,82 @@
+/* Business page: consistent industry layouts, in-section location navigation and roadmap. */
+.business-page .business-overview .split{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;align-items:start}
+.business-page .business-overview-copy{max-width:90ch}
+.business-page .business-section-head{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:12px;margin-bottom:30px}
+.business-page .business-section-head>p{max-width:90ch;margin:0;line-height:1.75}
+.business-page .showroom-header{display:flex;flex-direction:column;align-items:flex-start;gap:10px;margin-bottom:24px}
+.business-page .showroom-intro{max-width:90ch;margin:0;line-height:1.75}
+.industry-layout{display:grid;grid-template-columns:minmax(0,1fr) 168px;column-gap:36px;align-items:start}
+.industry-content{min-width:0;grid-column:1;grid-row:1}
+.industry-location-nav{grid-column:2;grid-row:1;align-self:start;position:sticky;top:calc(var(--header) + var(--section-nav-height,64px) + 28px);min-width:0;border-top:2px solid var(--blue);padding-top:15px}
+.industry-location-title{font-size:13px;font-weight:650;color:var(--blue);margin:0 0 12px}
+.industry-location-nav a{position:relative;display:flex;align-items:center;min-height:44px;padding:8px 6px 8px 18px;border-left:1px solid var(--line);font-size:13px;font-weight:500;line-height:1.45;color:var(--muted);word-break:keep-all;transition:color var(--ease),background var(--ease)}
+.industry-location-nav a::before{content:"";position:absolute;left:-3px;width:5px;height:5px;border-radius:50%;background:var(--line);transition:background var(--ease),transform var(--ease)}
+.industry-location-nav a[aria-current="location"]{color:var(--blue);font-weight:650;background:var(--blue-soft);border-left-color:var(--blue)}
+.industry-location-nav a[aria-current="location"]::before{background:var(--blue);transform:scale(1.25)}
+.industry-location-nav a:hover{color:var(--blue)}
+.business-page .business-showroom .showroom-grid{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(18px,2.2vw,32px);align-items:stretch}
+.business-page .business-showroom .showroom-figure{grid-column:1;grid-row:1}
+.business-page .business-showroom .showroom-panel{grid-column:2;grid-row:1;justify-content:flex-start;padding:clamp(20px,2.15vw,32px)}
+.business-page .business-showroom .showroom-figure .media-frame{height:100%;min-height:330px;flex:1;aspect-ratio:3/2}
+.business-page .business-showroom .showroom-figure img{height:100%;aspect-ratio:unset;object-fit:cover}
+.business-page .showroom-inquiry{margin-top:auto}
+.business-page .business-roadmap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:42px;border:0;border-radius:0;overflow:visible}
+.business-page .business-roadmap .business-roadmap-step{position:relative;min-width:0;display:flex;flex-direction:column;background:var(--white);border:1px solid var(--line);border-radius:3px;padding:28px 26px;overflow:visible}
+.business-step-track{display:flex;align-items:center;justify-content:space-between;margin-bottom:26px}
+.business-step-icon{width:65px;height:65px;display:grid;place-items:center;border:1px solid #cbd8e6;background:var(--blue-soft);border-radius:50%;color:var(--blue);flex:none}
+.business-step-icon svg{width:37px;height:37px}
+.business-step-number{font-size:25px;font-weight:600;font-variant-numeric:tabular-nums;line-height:1;color:var(--blue)}
+.business-page .business-roadmap .business-step-label{margin-bottom:8px}
+.business-page .business-roadmap h3{margin:0 0 12px;font-size:clamp(19px,1.75vw,22px)}
+.business-page .business-roadmap article>p{font-size:15px;line-height:1.75;margin:0 0 22px}
+.business-page .business-roadmap ul{margin-top:auto;min-height:60px}
+.business-roadmap-step:not(:last-child)::before,.business-roadmap-step:not(:last-child)::after{content:"";position:absolute;display:block;z-index:1;pointer-events:none}
+.business-roadmap-step:not(:last-child)::before{height:1px;background:var(--blue);width:25px;right:-34px;top:60px;transform-origin:left center}
+.business-roadmap-step:not(:last-child)::after{width:7px;height:7px;border-right:1px solid var(--blue);border-top:1px solid var(--blue);right:-34px;top:57px;transform:rotate(45deg)}
+@media(prefers-reduced-motion:no-preference){
+  .business-roadmap.is-playing .business-roadmap-step{animation:roadmap-enter .48s ease-out calc(var(--step-index)*.24s) both}
+  .business-roadmap.is-playing .business-step-icon{animation:roadmap-icon .48s ease-out calc(var(--step-index)*.24s + .08s) both}
+  .business-roadmap.is-playing .business-roadmap-step:not(:last-child)::before{animation:roadmap-arrow .26s ease-out calc(var(--step-index)*.24s + .24s) both}
+  .business-roadmap.is-playing .business-roadmap-step:not(:last-child)::after{animation:roadmap-arrowhead .22s ease-out calc(var(--step-index)*.24s + .32s) both}
+}
+@keyframes roadmap-enter{from{opacity:.25;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}
+@keyframes roadmap-icon{from{transform:scale(.85);opacity:.55}to{transform:scale(1);opacity:1}}
+@keyframes roadmap-arrow{from{opacity:.2;scale:0 1}to{opacity:1;scale:1 1}}
+@keyframes roadmap-arrowhead{from{opacity:0}to{opacity:1}}
+@media(max-width:1100px){
+  .industry-layout{grid-template-columns:minmax(0,1fr);gap:16px}
+  .industry-location-nav{grid-column:1;grid-row:1;top:calc(var(--header) + var(--section-nav-height,64px));z-index:70;background:var(--white);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:0;border:1px solid var(--line);border-top:2px solid var(--blue)}
+  .industry-location-title{display:none}
+  .industry-location-nav a{justify-content:center;text-align:center;padding:8px 5px;border-left:0;border-bottom:2px solid transparent;min-height:52px}
+  .industry-location-nav a+a{border-left:1px solid var(--line)}
+  .industry-location-nav a::before{display:none}
+  .industry-location-nav a[aria-current="location"]{border-bottom-color:var(--blue);border-left-color:var(--line)}
+  .industry-content{grid-column:1;grid-row:2}
+  .business-page .business-showroom{scroll-margin-top:64px}
+}
+@media(max-width:900px){
+  .business-page .business-showroom .showroom-grid{grid-template-columns:minmax(0,1fr);gap:16px}
+  .business-page .business-showroom .showroom-figure{grid-column:1;grid-row:1}
+  .business-page .business-showroom .showroom-panel{grid-column:1;grid-row:2}
+  .business-page .business-showroom .showroom-figure .media-frame{height:auto;min-height:0;aspect-ratio:3/2}
+  .business-page .business-showroom .showroom-figure img{height:100%;aspect-ratio:3/2}
+  .business-page .business-roadmap{gap:32px}
+  .business-page .business-roadmap .business-roadmap-step{padding:22px 18px}
+  .business-roadmap-step:not(:last-child)::before{width:18px;right:-26px;top:54px}
+  .business-roadmap-step:not(:last-child)::after{right:-26px;top:51px}
+}
+@media(max-width:760px){
+  .business-page .business-section-head{gap:9px;margin-bottom:20px}
+  .business-page .showroom-header{gap:8px;margin-bottom:18px}
+  .business-page .showroom-intro{font-size:15px}
+  .industry-location-nav a{font-size:12px;min-height:50px}
+  .business-page .business-roadmap{grid-template-columns:minmax(0,1fr);gap:35px}
+  .business-page .business-roadmap .business-roadmap-step{padding:24px}
+  .business-step-track{margin-bottom:18px}
+  .business-step-icon{width:55px;height:55px}
+  .business-step-icon svg{width:32px;height:32px}
+  .business-roadmap-step:not(:last-child)::before{width:1px;height:23px;right:auto;left:50%;top:auto;bottom:-29px;transform-origin:top center}
+  .business-roadmap-step:not(:last-child)::after{right:auto;left:calc(50% - 3px);top:auto;bottom:-29px;transform:rotate(135deg)}
+  @keyframes roadmap-arrow{from{opacity:.2;scale:1 0}to{opacity:1;scale:1 1}}
+}
+@media print{.industry-location-nav{display:none}.industry-layout{display:block}.business-roadmap-step{break-inside:avoid}}
