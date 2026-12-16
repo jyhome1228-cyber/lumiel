@@ -1,10 +1,10 @@
-/* LUMIEL: a restrained blue identity with a small copper accent. */
+/* LUMIEL: official logo navy with restrained technical copper accents. */
 :root {
   color-scheme: light;
-  --blue: #284f7c;
-  --blue-dark: #1e3f66;
+  --blue: #012559;
+  --blue-dark: #001b42;
   --blue-soft: #edf2f7;
-  --navy: #213d5d;
+  --navy: #012559;
   --accent: #b9653f;
   --accent-light: #edba9a;
   --aqua: #cedde9;

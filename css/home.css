@@ -1,9 +1,9 @@
 /* V12 — the home page is an integrated editorial composition rather than a series of boxed visuals. */
-.home .hero-optics{position:relative;overflow:hidden;color:var(--white);background:#203b58}
+.home .hero-optics{position:relative;overflow:hidden;color:var(--white);background:var(--blue)}
 .hero-stage{position:relative;min-height:clamp(530px,35vw,670px);isolation:isolate;display:flex;align-items:stretch}
 .hero-stage-image{position:absolute;inset:0 0 0 auto;width:73%;height:100%;z-index:-2;overflow:hidden}
 .hero-stage-image img{display:block;width:100%;height:100%;object-fit:cover;object-position:76% 52%}
-.hero-stage::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,#203b58 0%,#203b58 23%,rgba(32,59,88,.95) 32%,rgba(26,47,70,.74) 46%,rgba(18,35,53,.12) 66%,rgba(16,30,46,.06) 100%)}
+.hero-stage::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,var(--blue) 0%,var(--blue) 23%,rgba(1,37,89,.95) 32%,rgba(1,30,72,.74) 46%,rgba(1,23,55,.12) 66%,rgba(1,20,48,.06) 100%)}
 .hero-layout{display:flex;align-items:center;position:relative}
 .hero-content{width:min(100%,680px);padding:88px 0 104px}
 .hero-content .eyebrow{color:#d3e1ed;margin:0 0 22px;font-size:13px;letter-spacing:0;font-weight:550}
@@ -63,7 +63,7 @@
   .hero-content h1{font-size:42px}
   .hero-lead{font-size:15px}
   .hero-stage-image{width:74%}
-  .hero-stage::before{background:linear-gradient(90deg,#203b58 0%,#203b58 19%,rgba(32,59,88,.97) 30%,rgba(26,47,70,.78) 47%,rgba(18,35,53,.14) 77%)}
+  .hero-stage::before{background:linear-gradient(90deg,var(--blue) 0%,var(--blue) 19%,rgba(1,37,89,.97) 30%,rgba(1,30,72,.78) 47%,rgba(1,23,55,.14) 77%)}
 }
 @media(min-width:761px) and (max-width:1000px){
   .home .applications-home .cards{grid-template-columns:1fr;gap:30px}
@@ -74,7 +74,7 @@
   .hero-stage{min-height:0;display:block;padding-bottom:0}
   .hero-stage-image{inset:auto 0 0;width:100%;height:275px}
   .hero-stage-image img{object-position:80% 49%}
-  .hero-stage::before{background:linear-gradient(180deg,#203b58 0%,#203b58 42%,rgba(32,59,88,.90) 52%,rgba(21,40,58,.14) 73%,rgba(15,29,45,.08) 100%)}
+  .hero-stage::before{background:linear-gradient(180deg,var(--blue) 0%,var(--blue) 42%,rgba(1,37,89,.90) 52%,rgba(1,26,61,.14) 73%,rgba(1,19,44,.08) 100%)}
   .hero-layout{display:block;padding-bottom:220px}
   .hero-content{padding:52px 0 0;width:100%}
   .hero-content .eyebrow{margin-bottom:16px;font-size:12px}
@@ -107,7 +107,7 @@
   .technology-path p{font-size:14px}
   .hero-stage-image{height:230px}
   .hero-layout{padding-bottom:190px}
-  .hero-stage::before{background:linear-gradient(180deg,#203b58 0%,#203b58 44%,rgba(32,59,88,.91) 57%,rgba(21,40,58,.12) 79%,rgba(15,29,45,.08) 100%)}
+  .hero-stage::before{background:linear-gradient(180deg,var(--blue) 0%,var(--blue) 44%,rgba(1,37,89,.91) 57%,rgba(1,26,61,.12) 79%,rgba(1,19,44,.08) 100%)}
 }
 @media(max-width:380px){.hero-actions{gap:8px}.hero-actions .button,.hero-secondary{padding-inline:12px;font-size:13px}}
 @media(prefers-reduced-motion:reduce){.hero-stage-image img{animation:none}}

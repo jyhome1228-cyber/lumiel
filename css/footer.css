@@ -1,8 +1,10 @@
 /* Brand footer: verified business data is kept in HTML. */
-.footer { background: var(--blue-dark); color: white; padding: 56px 0 24px; }
+.footer { background: var(--blue); color: white; padding: 56px 0 24px; }
 .footer-main { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr) minmax(0, 1fr); gap: 40px; padding-bottom: 44px; }
 .footer-main > * { min-width: 0; }
-.footer .logo { margin-bottom: 18px; font-size: 28px; }
+.footer .logo { margin-bottom: 14px; }
+.footer .logo img { width: 188px; }
+@media (max-width: 760px) { .footer .logo img { width: 164px; } }
 .footer-brand > p { color: #dce6ff; margin-bottom: 0; font-size: 14px; }
 .footer-business { margin: 22px 0 0; font-size: 13px; }
 .footer-business div { display: flex; gap: 12px; margin: 5px 0; }

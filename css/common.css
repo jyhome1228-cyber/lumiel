@@ -23,7 +23,9 @@ h1 { font-size: var(--heading-xl); line-height: 1.35; }
 h2 { font-size: var(--heading-lg); line-height: 1.45; }
 h3 { font-size: var(--heading-md); line-height: 1.45; }
 p { word-break: keep-all; overflow-wrap: break-word; line-break: strict; }
-.logo { display: inline-flex; align-items: center; font-size: 26px; font-weight: 800; line-height: 1; }
+.logo { display: inline-flex; align-items: center; min-height: 44px; line-height: 1; flex-shrink: 0; }
+.logo img { display: block; width: 168px; max-width: 100%; height: auto; }
+@media (max-width: 900px) { .logo img { width: 144px; } }
 .eyebrow { display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 600; color: var(--blue); margin-bottom: 16px; }
 .note, .tech-note { font-size: 13px; color: var(--muted); margin: 24px 0 0; }
 .button { display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 48px; max-width: 100%; padding: 12px 22px; border: 1px solid var(--line); border-radius: 4px; background: transparent; color: var(--blue); font-size: 15px; font-weight: 600; line-height: 1.5; text-align: center; transition: background var(--ease), color var(--ease), border-color var(--ease), box-shadow var(--ease); }

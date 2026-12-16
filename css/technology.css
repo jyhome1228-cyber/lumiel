@@ -103,11 +103,11 @@
 .principle-line { height: 26px; width: 1px; background: var(--accent); position: relative; margin-block: 5px; }
 .principle-line::after, .principle-branches span::after { content: ""; position: absolute; bottom: 0; left: 50%; width: 5px; height: 5px; border-right: 1px solid currentColor; border-bottom: 1px solid currentColor; transform: translateX(-50%) rotate(45deg); }
 .principle-line { color: var(--accent); }
-.principle-material { width: 100%; background: #24496f; color: white; padding: clamp(15px,2.1vw,26px); border-radius: 4px; text-align: center; }
+.principle-material { width: 100%; background: var(--blue); color: white; padding: clamp(15px,2.1vw,26px); border-radius: 4px; text-align: center; }
 .principle-material-label { font-size: 16px; font-weight: 600; }
 .principle-charges { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; margin-block: 16px 14px; }
 .principle-charge { display: flex; align-items: center; justify-content: center; gap: 10px; min-width: 0; padding: 11px; background: #ffffff12; border: 1px solid #ffffff35; border-radius: 4px; }
-.principle-charge > span { display: grid; place-items: center; width: 32px; height: 32px; flex: none; font-size: 16px; font-weight: 550; font-family: var(--font); letter-spacing: 0; border-radius: 50%; background: #dce8f0; color: #24496f; }
+.principle-charge > span { display: grid; place-items: center; width: 32px; height: 32px; flex: none; font-size: 16px; font-weight: 550; font-family: var(--font); letter-spacing: 0; border-radius: 50%; background: #dce8f0; color: var(--blue); }
 .principle-charge.hole > span { background: #e6b79d; color: #402a20; }
 .principle-charge b { font-size: 14px; font-weight: 600; }
 .principle-material-note { font-size: 13px; line-height: 1.5; }
