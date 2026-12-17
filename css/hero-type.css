@@ -44,3 +44,51 @@
   #main .subhero .wrap > h1 + p .intro-break {display:none}
   #main .tech-hero .wrap > h1 + p {max-width:100%}
 }
+/* Section introductions sit one step below the hero. */
+#main {
+  --section-title:28px;
+  --section-subtitle:23px;
+  --section-copy:15px;
+}
+#main .eyebrow:has(+ h2),
+#main .showroom-header .eyebrow {
+  font-size:13px;
+  font-weight:500;
+  letter-spacing:0;
+  line-height:1.75;
+  margin:0 0 12px;
+}
+#main .eyebrow + h2,
+#main .showroom-header h3 {
+  font-size:var(--section-title);
+  font-weight:600;
+  letter-spacing:-.03em;
+  line-height:1.35;
+  margin:0;
+  word-break:keep-all;
+  text-wrap:balance;
+}
+#main .eyebrow + h2:has(+ p) {margin-bottom:16px}
+#main .showroom-header h3 {font-size:var(--section-subtitle)}
+#main .eyebrow + h2 + p,
+#main :is(.tech-section-heading,.business-section-head,.contact-intro-heading,.showroom-header) > p,
+#main .business-overview-copy > p:first-child {
+  font-size:var(--section-copy);
+  font-weight:400;
+  letter-spacing:-.03em;
+  line-height:1.8;
+  margin-top:0;
+  word-break:keep-all;
+}
+@media(max-width:1099px){
+  #main {--section-title:25px;--section-subtitle:21px}
+}
+@media(max-width:760px){
+  #main {--section-title:22px;--section-subtitle:20px;--section-copy:14px}
+  #main .eyebrow:has(+ h2),#main .showroom-header .eyebrow {margin-bottom:10px}
+  #main .eyebrow + h2:has(+ p) {margin-bottom:12px}
+  #main .eyebrow + h2 {line-height:1.38}
+}
+@media(max-width:360px){
+  #main {--section-title:21px;--section-subtitle:19px}
+}
