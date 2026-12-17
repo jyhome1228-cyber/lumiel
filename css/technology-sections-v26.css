@@ -1,0 +1,25 @@
+/* Technology: distinguish the research, FAQ and industry application sections. */
+.technology .tech-section-nav{--section-nav-count:6}
+.technology .tech-faq-band{background:#f4f7fa;border-block:1px solid var(--line);padding-block:clamp(64px,5.8vw,96px)}
+.technology #difference{padding-bottom:clamp(64px,5.8vw,96px)}
+.technology #applications{padding-block:clamp(64px,5.8vw,96px)}
+.technology #applications .next-fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:32px;border-block:1px solid var(--line)}
+.technology #applications .next-fields>a{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:23px 24px;color:var(--navy);font-size:clamp(16px,1.25vw,19px);font-weight:650;line-height:1.45;word-break:keep-all;text-decoration:none;transition:background-color .24s ease,color .24s ease}
+.technology #applications .next-fields>a:first-child{padding-left:0}
+.technology #applications .next-fields>a+a{border-left:1px solid var(--line)}
+.technology #applications .next-fields>a::after{content:"";display:block;width:8px;height:8px;border-top:1.5px solid currentColor;border-right:1.5px solid currentColor;transform:rotate(45deg);flex:none;transition:transform .24s ease}
+@media(hover:hover){.technology #applications .next-fields>a:hover{background:var(--paper);color:var(--navy)}.technology #applications .next-fields>a:hover::after{transform:translateX(3px) rotate(45deg)}}
+.technology #applications>p:last-child{margin:20px 0 0;color:var(--muted);line-height:1.7}
+.technology #applications>p:last-child>a{display:inline-block;color:var(--navy);font-weight:650;text-decoration:underline;text-underline-offset:4px;margin-left:8px}
+@media(max-width:760px){
+ .technology .tech-section-nav .wrap{display:flex;grid-template-columns:none;gap:22px;overflow-x:auto;overflow-y:hidden;width:100%;padding-inline:var(--gutter);scrollbar-width:none;scroll-padding-inline:var(--gutter);overscroll-behavior-x:contain}
+ .technology .tech-section-nav .wrap::-webkit-scrollbar{display:none}
+ .technology .tech-section-nav a{flex:0 0 auto;white-space:nowrap;min-height:56px;padding:10px 0;font-size:12.5px}
+ .technology .tech-section-nav a::after{left:0;right:0}
+ .technology .tech-faq-band,.technology #applications{padding-block:58px}
+ .technology #difference{padding-bottom:58px}
+ .technology #applications .next-fields{grid-template-columns:1fr;margin-top:24px}
+ .technology #applications .next-fields>a,.technology #applications .next-fields>a:first-child{padding:18px 0}
+ .technology #applications .next-fields>a+a{border-left:0;border-top:1px solid var(--line)}
+}
+@media(prefers-reduced-motion:reduce){.technology #applications .next-fields>a,.technology #applications .next-fields>a::after{transition:none}}

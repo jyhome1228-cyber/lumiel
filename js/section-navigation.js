@@ -16,6 +16,21 @@
       else entry.link.removeAttribute('aria-current');
     });
     active = current;
+    // Keep the selected item visible in the Technology mobile navigation without moving the page.
+    if (nav.classList.contains('tech-section-nav')) {
+      const scroller = nav.querySelector('.wrap');
+      if (scroller && scroller.scrollWidth > scroller.clientWidth + 1) {
+        const bounds = scroller.getBoundingClientRect();
+        const item = current.link.getBoundingClientRect();
+        const inset = parseFloat(getComputedStyle(scroller).paddingLeft) || 0;
+        const shift = item.left < bounds.left + inset ? item.left - bounds.left - inset
+          : item.right > bounds.right - inset ? item.right - bounds.right + inset : 0;
+        if (shift) scroller.scrollTo({
+          left: scroller.scrollLeft + shift,
+          behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'
+        });
+      }
+    }
   };
   const clearPending = () => {
     pending = null;
