@@ -15,8 +15,10 @@
 .journal-list h2{margin:20px 0 8px;font-size:clamp(19px,1.55vw,23px);line-height:1.48;color:var(--navy);font-weight:650}
 .journal-list p{font-size:16px;text-wrap:pretty}
 .journal button[type=button]{text-decoration:underline;padding-left:0}
-.prose{max-width:700px;margin:auto}
-.reading figure{max-width:960px;margin:44px auto 52px}
+/* One editorial reading column for headline, lead, photography, body and navigation. */
+.reading{--reading-width:700px;max-width:var(--reading-width)}
+.reading .prose{width:100%;max-width:100%;margin-inline:auto}
+.reading figure{width:100%;max-width:100%;margin:44px auto 52px}
 .reading img{aspect-ratio:2}
 .reading .prose p{font-size:18px;line-height:1.97;letter-spacing:-.024em;margin:0 0 24px}
 .reading .prose h2{font-size:25px;color:var(--navy);line-height:1.5;margin:54px 0 18px;font-weight:650}
