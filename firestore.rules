@@ -1,0 +1,37 @@
+rules_version = '2';
+service cloud.firestore {
+ match /databases/{database}/documents {
+  function admin() {
+   return request.auth != null && exists(/databases/$(database)/documents/admins/$(request.auth.uid));
+  }
+  function bounded(v,n) {return v is string && v.size() > 0 && v.size() <= n;}
+  match /admins/{uid} {
+   allow get: if request.auth != null && request.auth.uid == uid;
+  }
+  match /inquiries/{id} {
+   allow read: if admin();
+   allow create: if valid(request.resource.data);
+   function valid(d) {
+    return d.keys().hasOnly(['type','industry','name','company','email','message','status','createdAt','consent'])
+     && d.type in ['business','technology','research','ir','other']
+     && d.industry in ['','water','marine','architecture','living','other']
+     && bounded(d.name,60) && d.company is string && d.company.size() <= 100
+     && bounded(d.email,254) && d.email.matches('^[^ @]+@[^ @]+[.][^ @]+$')
+     && bounded(d.message,3000) && d.status == '신규' && d.consent == true && d.createdAt == request.time;
+   }
+   allow update: if admin() && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status'])
+    && request.resource.data.status in ['신규','검토 중','답변 완료','보관'];
+   allow delete: if admin();
+  }
+  match /visits/{id} {
+   allow read: if admin();
+   allow create: if id.matches('^[a-f0-9-]{36}$') && request.resource.data.keys().hasOnly(['createdAt','page'])
+    && request.resource.data.createdAt == request.time
+    && request.resource.data.page in ['홈','기업 소개','기술','사업','매거진','문의'];
+  }
+  match /stories/{id} {
+   allow read: if true;
+   allow write: if admin();
+  }
+ }
+}

@@ -1,9 +1,10 @@
 (() => {
  const main=document.querySelector('.journal');
+ if(!main)return;
  const form=main.querySelector('form'), input=form.elements.q, reset=main.querySelector('button[type=button]'), status=main.querySelector('[role=status]');
- const articles=[...main.querySelectorAll('article')];
  const normalize=s=>s.normalize('NFC').toLowerCase().replace(/\s+/g,'');
  function filter(){
+   const articles=[...main.querySelectorAll('article')];
    const q=normalize(input.value);
    for(const el of articles) el.hidden=!normalize(el.textContent).includes(q);
    const count=articles.filter(el=>!el.hidden).length;
