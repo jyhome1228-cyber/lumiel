@@ -94,3 +94,10 @@
  .business-partnership-banner h2{font-size:19px}
  .business-partnership-banner .business-contact-button{max-width:100%;min-height:44px}
 }
+
+/* Equal resting state for every industry. Emphasis follows hover or keyboard focus only. */
+.business-page .business-fields a{background:var(--white);color:var(--ink);transition:background-color .28s ease,color .28s ease}
+.business-page .business-fields a:focus-visible{background:var(--blue-soft);color:var(--navy);outline-offset:-3px}
+@media(hover:hover){.business-page .business-fields a:hover{background:var(--blue-soft);color:var(--navy)}}
+@media(max-width:1399px){.business-page .roadmap-copy-break{display:none}}
+@media(prefers-reduced-motion:reduce){.business-page .business-fields a{transition:none}}

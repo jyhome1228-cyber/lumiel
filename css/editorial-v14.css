@@ -101,8 +101,6 @@ main .subhero.has-visual .wrap>p:last-child{color:#e3edf7;font-size:17px;max-wid
 /* Business: focus on core marine field and separately describe the development plan. */
 .business-page .business-fields{border:1px solid var(--line);border-radius:3px;overflow:hidden}
 .business-page .business-fields a{padding:24px 28px}
-.business-page .business-fields a:first-child{background:var(--blue);color:white}
-.business-page .business-fields a:first-child :is(span,p){color:#e5edf8}
 .business-page .business-showroom .showroom-header h3{font-size:clamp(24px,2.2vw,34px);color:var(--blue)}
 .business-page .showroom-panel{border-color:var(--line)}
 .business-page .business-development-grid{border:1px solid var(--line);border-radius:3px;overflow:hidden}
