@@ -13,7 +13,13 @@ async function start(){
    f.setDoc(f.doc(db,'visits',id),{createdAt:f.serverTimestamp(),page}).catch(()=>sessionStorage.removeItem(key));
   }
  }catch{}
- if(page==='문의')inquiry(db,f);
+ if(page==='문의'){
+  // Retain the draft/copy interface until public Firestore reads are available.
+  try {
+   await f.getDocFromServer(f.doc(db,'stories','contact-readiness'));
+   inquiry(db,f);
+  } catch (error) { console.warn('Online inquiries unavailable',error.code); }
+ }
  if(page==='매거진'&&!isPost)await magazine(db,f);
 }
 function inquiry(db,f){

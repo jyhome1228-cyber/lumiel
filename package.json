@@ -1,0 +1,1 @@
+{"name":"lumiel-firebase","private":true,"dependencies":{"firebase":"13.5.1"},"scripts":{"build":"esbuild js/firebase-entry.js --bundle --minify --platform=browser --format=esm --target=es2020 --external:./firebase-config.js --outfile=js/db.js"},"devDependencies":{"esbuild":"0.28.2"}}
