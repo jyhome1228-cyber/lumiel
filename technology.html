@@ -37,7 +37,7 @@
 <link rel="stylesheet" href="css/materials.css?v=1">
 <link rel="stylesheet" href="css/technology-motion-v19.css?v=1">
 <script defer src="js/technology-motion.js?v=1"></script>
-</head>
+<script defer src="js/reaction-cycle.js"></script><link rel="stylesheet" href="css/application-v21.css"></head>
 <body id="top">
 <a class="skip" href="#main">본문 바로가기</a><header class="header"><div class="wrap nav">
 <a class="logo header-logo" href="index.html" aria-label="루미엘 홈"><img src="assets/brand/logo.svg?v=16" width="492" height="105" alt="LUMIEL"></a><button class="menu" type="button" aria-expanded="false" aria-controls="gnb" aria-label="메뉴 열기"><span></span><span></span></button><nav id="gnb" aria-label="주 메뉴"><a href="company.html"><span>About Us</span><span class="nav-ko">기업 소개</span></a><a href="technology.html" aria-current="page"><span>Technology</span><span class="nav-ko">핵심 기술</span></a><a href="business.html"><span>Business</span><span class="nav-ko">사업 분야</span></a><a href="news.html"><span>Magazine</span><span class="nav-ko">매거진</span></a><a href="contact.html" class="nav-contact"><span>Contact</span><span class="nav-ko">문의하기</span></a></nav>
@@ -66,7 +66,7 @@
         <p class="eyebrow">Development Background</p>
         <h2 id="technology-background-title">선체 표면의 생물 부착,<br>왜 새로운 기술이 필요한가</h2>
       </div>
-      <p class="tech-intro">선박 표면의 생물 부착은 마찰 저항을 높여 운항 효율에 영향을 줄 수 있습니다. 기존 방오 방식의 제약을 고려한 새로운 소재 접근이 필요합니다.</p>
+      <p class="tech-intro">선박 표면의 생물 부착은 마찰 저항을 높여 운항 효율에 영향을 줄 수 있습니다.<br>기존 방오 방식의 제약을 고려한 새로운 소재 접근이 필요합니다.</p>
     </div>
     <div class="tech-contexts" data-reveal-group>
       <article data-reveal>
@@ -98,6 +98,7 @@
     <p class="eyebrow">Core Technology</p>
     <h2 id="technology-overview-title">루미엘 주요 소재 작동 원리</h2>
     <p class="lm-lead">루미엘은 가시광에 반응하는 광촉매를 활용해 선박 표면에 미생물이 모여 만드는 얇은 막, 바이오필름의 형성을 억제하는 방오 소재를 개발합니다.</p>
+    <div class="reaction-controls"><button type="button" hidden>모션 일시정지</button></div>
     <div class="lm-steps"><article>
 <div class="lm-reaction-mark"><svg viewBox="0 0 210 210" width="140" height="140" aria-hidden="true" focusable="false"><circle cx="105" cy="105" r="91" stroke="#c4d3e5" stroke-width="1.6" fill="white"/><g class="lm-light-rays"><path d="M4 83h56m-8 -6 8 6 -8 6" fill="none" stroke="#012559" stroke-width="2" stroke-linecap="round"/><path d="M4 105h56m-8 -6 8 6 -8 6" fill="none" stroke="#012559" stroke-width="2" stroke-linecap="round"/><path d="M4 127h56m-8 -6 8 6 -8 6" fill="none" stroke="#012559" stroke-width="2" stroke-linecap="round"/></g><circle cx="121" cy="105" r="52" fill="#012559"/><text x="121" y="102" fill="white" text-anchor="middle" font-family="Arial, Noto Sans CJK KR,sans-serif" font-weight="bold" font-size="20">가시광</text><text x="121" y="126" fill="white" text-anchor="middle" font-family="Arial, Noto Sans CJK KR,sans-serif" font-weight="bold" font-size="15">(태양광)</text></svg></div>
 <h3>가시광 흡수</h3><p>광촉매가 햇빛에 포함된 가시광 에너지를 흡수합니다.</p></article>
@@ -156,11 +157,15 @@
     </div>
   </section>
 
-  <section class="tech-cta-band">
-    <div class="wrap tech-cta" data-reveal>
-      <div><p class="eyebrow">Business</p><h2>산업별 소재 적용 분야</h2><p>정수기 필터·선박 방오도료·건축자재의 적용 조건을 확인하세요.</p></div>
-      <div class="tech-actions"><a class="button dark" href="business.html">사업 분야 살펴보기</a><a class="button" href="contact.html?type=technology">기술 협력 문의</a></div>
+  <section class="lm-next wrap section" aria-labelledby="next-fields">
+    <p class="eyebrow">Applications</p>
+    <h2 id="next-fields">광촉매를 어디에 적용할 수 있을까요?</h2>
+    <div class="next-fields">
+      <a href="business.html#marine">선박·해양 코팅</a>
+      <a href="business.html#water">정수기 필터·수처리</a>
+      <a href="business.html#architecture">건축자재·기능성 표면</a>
     </div>
+    <p>다른 제품에 적용하고 싶으신가요? <a href="contact.html?type=technology#inquiry-form-area">기술 협력 문의</a></p>
   </section>
 </main>
 <footer class="footer"><div class="wrap">
