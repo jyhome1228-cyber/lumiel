@@ -1,0 +1,41 @@
+/* Keep sentences together and only use the editorial break when both lines fit. */
+#main .lm-copy {
+  word-break:keep-all;
+  overflow-wrap:anywhere;
+  text-wrap:balance;
+  line-break:strict;
+}
+#main .lm-copy .lm-sentence {
+  display:block;
+  font:inherit;
+  letter-spacing:inherit;
+  color:inherit;
+  margin:0;
+  padding:0;
+  text-wrap:balance;
+  container:sentence / inline-size;
+}
+#main .lm-copy br.lm-clause {display:none}
+@container sentence (min-width:23em) and (max-width:42em) {#main .lm-copy br.c23-42{display:inline}}
+@container sentence (min-width:26em) and (max-width:46em) {#main .lm-copy br.c26-46{display:inline}}
+@container sentence (min-width:30em) and (max-width:43em) {#main .lm-copy br.c30-43{display:inline}}
+@container sentence (min-width:21em) and (max-width:37em) {#main .lm-copy br.c21-37{display:inline}}
+@container sentence (min-width:21em) and (max-width:38em) {#main .lm-copy br.c21-38{display:inline}}
+@container sentence (min-width:30em) and (max-width:44em) {#main .lm-copy br.c30-44{display:inline}}
+@container sentence (min-width:25em) and (max-width:46em) {#main .lm-copy br.c25-46{display:inline}}
+@container sentence (min-width:24em) and (max-width:36em) {#main .lm-copy br.c24-36{display:inline}}
+@container sentence (min-width:19em) and (max-width:32em) {#main .lm-copy br.c19-32{display:inline}}
+@container sentence (min-width:18em) and (max-width:34em) {#main .lm-copy br.c18-34{display:inline}}
+@container sentence (min-width:22em) and (max-width:38em) {#main .lm-copy br.c22-38{display:inline}}
+@container sentence (min-width:23em) and (max-width:43em) {#main .lm-copy br.c23-43{display:inline}}
+@container sentence (min-width:24em) and (max-width:45em) {#main .lm-copy br.c24-45{display:inline}}
+@container sentence (min-width:41em) and (max-width:59em) {#main .lm-copy br.c41-59{display:inline}}
+@container sentence (min-width:25em) and (max-width:45em) {#main .lm-copy br.c25-45{display:inline}}
+@container sentence (min-width:30em) and (max-width:53em) {#main .lm-copy br.c30-53{display:inline}}
+@container sentence (min-width:23em) and (max-width:45em) {#main .lm-copy br.c23-45{display:inline}}
+@container sentence (min-width:28em) and (max-width:48em) {#main .lm-copy br.c28-48{display:inline}}
+@container sentence (min-width:27em) and (max-width:51em) {#main .lm-copy br.c27-51{display:inline}}
+@container sentence (min-width:24em) and (max-width:46em) {#main .lm-copy br.c24-46{display:inline}}
+@container sentence (min-width:19em) and (max-width:31em) {#main .lm-copy br.c19-31{display:inline}}
+
+#main .journal-list article p, #main .deck {text-wrap:balance;word-break:keep-all}
