@@ -1,0 +1,52 @@
+/* Contact v18 — open collaboration, same brand grid and honest availability. */
+.contact-page .contact-hero .wrap>p:last-child{max-width:66ch}
+.contact-page .contact-intro{padding-block:clamp(54px,5.4vw,78px)}
+.contact-page .contact-intro-heading{display:flex;flex-direction:column;align-items:flex-start;gap:13px}
+.contact-page .contact-intro-heading>p{margin:0;max-width:90ch;line-height:1.75;font-size:16px}
+.contact-page .contact-types{gap:22px;margin-top:30px}
+.contact-page .contact-types article{padding:0;border:1px solid var(--line);border-radius:3px;display:flex;min-width:0;transition:border-color 200ms ease,background 200ms ease,box-shadow 200ms ease}
+.contact-type-card{display:flex;flex-direction:column;align-items:flex-start;flex:1;width:100%;min-width:0;padding:28px;color:var(--ink)}
+.contact-card-icon{display:grid;place-items:center;width:64px;height:64px;margin-bottom:21px;background:var(--blue-soft);color:var(--blue);border-radius:3px;transition:background 200ms ease,color 200ms ease}
+.contact-card-icon svg{width:39px;height:39px}
+.contact-page .contact-types .contact-type-label{display:block;font-size:12px;font-weight:650;margin:0}
+.contact-page .contact-types h3{font-size:22px;line-height:1.45;margin:9px 0 12px;color:var(--blue)}
+.contact-page .contact-types p{max-width:none;margin:0 0 24px;line-height:1.75;font-size:15.5px}
+.contact-type-action{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:auto;border-top:1px solid var(--line);padding-top:16px;width:100%;font-size:14px;font-weight:650;color:var(--blue)}
+.contact-type-action svg{width:19px;height:19px;flex:none;transition:transform 200ms ease}
+.contact-type-card:focus-visible{outline:2px solid var(--blue);outline-offset:-4px}
+@media(hover:hover){
+ .contact-page .contact-types article:hover{border-color:var(--blue);box-shadow:0 10px 20px #0125590a;background:#fcfdff}
+ .contact-type-card:hover .contact-card-icon{background:var(--blue);color:white}
+ .contact-type-card:hover .contact-type-action svg{transform:translateX(4px)}
+}
+.contact-page .contact-section{padding-block:clamp(48px,5vw,76px)}
+.contact-page .contact-grid{gap:clamp(30px,4vw,66px)}
+.contact-page .contact-grid>aside>p:not(.eyebrow){max-width:65ch}
+.contact-page .contact-availability h3{max-width:none;margin:12px 0 12px}
+.contact-page .contact-status{max-width:none}
+.contact-page .inquiry-context{padding:9px 12px;margin:0 0 18px;background:var(--blue-soft);border:0;border-radius:2px}
+.contact-page .contact-ir{gap:15px;grid-template-columns:1fr;padding-block:clamp(48px,5vw,76px)}
+.contact-page .contact-ir h2{margin:0}
+.contact-page .contact-ir-copy{padding:0}
+.contact-page .contact-ir-copy p{max-width:90ch;margin-bottom:12px;font-size:16px}
+.contact-page .contact-ir-copy .contact-ir-note{margin:0;font-size:13px}
+.contact-page .contact-next{padding-block:40px}
+.contact-page .contact-next h2{font-size:clamp(21px,2vw,26px)}
+@media(max-width:1050px){
+ .contact-page .contact-types{gap:14px}
+ .contact-type-card{padding:22px}
+ .contact-page .contact-types h3{font-size:20px}
+}
+@media(max-width:760px){
+ .contact-page .contact-hero .wrap>p:last-child{max-width:34ch}
+ .contact-page .contact-intro-heading>p{font-size:15px}
+ .contact-page .contact-types{grid-template-columns:1fr;gap:14px;margin-top:24px}
+ .contact-type-card{padding:23px}
+ .contact-card-icon{width:52px;height:52px;margin-bottom:15px}
+ .contact-card-icon svg{width:32px;height:32px}
+ .contact-page .contact-types h3{margin:6px 0 9px}
+ .contact-page .contact-types p{font-size:15px;margin-bottom:18px}
+ .contact-type-action{padding-top:13px}
+ .contact-page .contact-next{padding-block:30px}
+}
+@media(prefers-reduced-motion:reduce){.contact-card-icon,.contact-type-action svg{transition:none}}
