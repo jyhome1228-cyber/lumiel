@@ -6,6 +6,27 @@
   if (root.hasAttribute('data-lumiel-motion')) return;
   root.setAttribute('data-lumiel-motion', 'initialized');
 
+  // Extend the shared entrance system to editorial and previously static content.
+  const selectors = [
+    '.journal-list article',
+    '.reading > article > figure',
+    '.reading > article > .prose:not(:first-child) > p',
+    '.reading > article > .prose:not(:first-child) > h2',
+    '.reading > article > .prose:not(:first-child) > aside',
+    '.reading > nav',
+    '.lm-tech > .eyebrow', '.lm-tech > h2', '.lm-tech > .lm-lead',
+    '.coating-comparison', '.company .lm-fields',
+    '.business-partnership-banner', '.news-back'
+  ];
+  document.querySelector('.journal-list')?.setAttribute('data-reveal-group', '');
+  document.querySelectorAll(selectors.join(',')).forEach(element => {
+    // Do not duplicate existing specialised chart, reaction or roadmap motion.
+    if (!element.closest('[data-reveal]')) element.setAttribute('data-reveal', '');
+  });
+  document.querySelectorAll('.reading > article > figure').forEach(element => {
+    element.setAttribute('data-motion-image', '');
+  });
+
   const reveals = [...document.querySelectorAll('[data-reveal]')];
   const images = [...document.querySelectorAll('[data-motion-image]')];
   if (!reveals.length && !images.length) return;
@@ -91,7 +112,7 @@
       imageHandled.add(host);
       if (!active || !image.naturalWidth || !inViewport(host)) return;
       host.dataset.imageState = 'entering';
-      timers.set(host, window.setTimeout(() => finishImage(host), 700));
+      timers.set(host, window.setTimeout(() => finishImage(host), 900));
     });
 
     if (image.complete) play();
@@ -112,7 +133,7 @@
     if (element.dataset.revealState === 'pending' && !immediate && active && !document.hidden) {
       element.style.setProperty('--reveal-delay', `${delay}ms`);
       element.dataset.revealState = 'entering';
-      timers.set(element, window.setTimeout(() => finishReveal(element), 540 + delay));
+      timers.set(element, window.setTimeout(() => finishReveal(element), 850 + delay));
     } else if (immediate || element.dataset.revealState !== 'entering') {
       finishReveal(element);
     }
@@ -152,7 +173,7 @@
         if (!target.hasAttribute('data-reveal')) return;
         const group = target.closest('[data-reveal-group]');
         const count = groupCounts.get(group) || 0;
-        const delay = group && window.innerWidth > 760 ? Math.min(count * 40, 120) : 0;
+        const delay = group && window.innerWidth > 760 ? Math.min(count * 65, 195) : 0;
         if (group) groupCounts.set(group, count + 1);
         reveal(target, delay);
       });
@@ -203,4 +224,89 @@
   } catch (_) {
     showAll();
   }
+})();
+
+
+/* Site-wide first impression, native cross-page transitions and one desktop pointer accent. */
+(() => {
+  'use strict';
+  const root = document.documentElement;
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const fine = matchMedia('(hover: hover) and (pointer: fine)');
+  const entry = document.querySelector('.home .hero-content, .subhero > .wrap, .journal-top, .reading > article > .prose:first-child, .error-card');
+  if (entry && !reduced.matches && !location.hash) entry.setAttribute('data-page-entry', '');
+
+  // Native cross-document transitions need no click interception; anchor links,
+  // modified clicks and browser history retain their normal behaviour.
+  window.addEventListener('pagereveal', event => {
+    if (!event.viewTransition) return;
+    root.classList.add('lm-cross-document');
+    if (reduced.matches || root.classList.contains('lm-intro-active')) event.viewTransition.skipTransition();
+  });
+  window.addEventListener('pageswap', () => {
+    if (entry) entry.removeAttribute('data-page-entry');
+    root.classList.remove('lm-intro-active');
+    hideDot();
+  });
+  window.addEventListener('pageshow', event => {
+    if (event.persisted) {
+      root.classList.remove('lm-intro-active');
+      if (entry) entry.removeAttribute('data-page-entry');
+      hideDot();
+    }
+  });
+  // The splash also has a CSS-only exit, so a script failure never blocks access.
+  const intro = document.querySelector('.lm-site-intro');
+  if (intro && root.classList.contains('lm-intro-active')) {
+    window.setTimeout(() => {
+      intro.remove();
+      root.classList.remove('lm-intro-active');
+    }, 2400);
+  }
+
+  let dot = null, frame = 0, shown = false;
+  let x = 0, y = 0, tx = 0, ty = 0;
+  function hideDot() {
+    shown = false;
+    if (frame) { cancelAnimationFrame(frame); frame = 0; }
+    if (dot) dot.classList.remove('is-visible');
+  }
+  function render() {
+    frame = 0;
+    if (!shown || !dot) return;
+    x += (tx - x) * .25;
+    y += (ty - y) * .25;
+    if (Math.abs(tx - x) + Math.abs(ty - y) < .15) { x = tx; y = ty; }
+    dot.style.transform = 'translate3d(' + x + 'px,' + y + 'px,0)';
+    if (x !== tx || y !== ty) frame = requestAnimationFrame(render);
+  }
+  function move(event) {
+    if (event.pointerType !== 'mouse' || !fine.matches || reduced.matches) return;
+    if (!dot) {
+      dot = document.createElement('span');
+      dot.className = 'lm-cursor-dot';
+      dot.setAttribute('aria-hidden', 'true');
+      document.body.append(dot);
+    }
+    tx = event.clientX + 11; ty = event.clientY + 11;
+    if (!shown) {
+      x = tx; y = ty;
+      dot.style.transform = 'translate3d(' + x + 'px,' + y + 'px,0)';
+      shown = true;
+      dot.classList.add('is-visible');
+    }
+    if (!frame) frame = requestAnimationFrame(render);
+  }
+  document.addEventListener('pointermove', move, { passive: true });
+  document.documentElement.addEventListener('pointerleave', hideDot);
+  document.addEventListener('pointerdown', event => { if (event.pointerType !== 'mouse') hideDot(); }, { passive: true });
+  document.addEventListener('keydown', event => { if (event.key === 'Tab' || event.key === 'Escape') { hideDot(); root.classList.remove('lm-intro-active'); } });
+  document.addEventListener('visibilitychange', () => { if (document.hidden) hideDot(); });
+  window.addEventListener('blur', hideDot);
+  const sync = () => {
+    hideDot();
+    if (reduced.matches) root.classList.remove('lm-intro-active');
+  };
+  if (fine.addEventListener) fine.addEventListener('change', sync);
+  if (reduced.addEventListener) reduced.addEventListener('change', sync);
 })();

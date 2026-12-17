@@ -1,8 +1,8 @@
 /* Motion is optional: unenhanced HTML and the first viewport stay visible. */
 :root {
   --motion-ease-out: cubic-bezier(.22, .61, .36, 1);
-  --motion-reveal-distance: 10px;
-  --motion-reveal-duration: 440ms;
+  --motion-reveal-distance: 14px;
+  --motion-reveal-duration: 700ms;
 }
 
 [data-motion-image] { overflow: hidden; isolation: isolate; }
@@ -14,7 +14,7 @@
 
 @media (prefers-reduced-motion: no-preference) {
   .motion-ready [data-reveal][data-reveal-state="pending"] {
-    opacity: .72;
+    opacity: .48;
     transform: translateY(var(--motion-reveal-distance));
   }
 
@@ -25,7 +25,7 @@
 
   .motion-ready [data-motion-image][data-image-state="entering"] > img,
   .motion-ready [data-motion-image][data-image-state="entering"] > picture > img {
-    animation: lumiel-image-settle 600ms var(--motion-ease-out) both;
+    animation: lumiel-image-settle 780ms var(--motion-ease-out) both;
     will-change: transform;
   }
 
@@ -55,7 +55,7 @@
 }
 
 @keyframes lumiel-reveal {
-  from { opacity: .72; transform: translateY(var(--motion-reveal-distance)); }
+  from { opacity: .48; transform: translateY(var(--motion-reveal-distance)); }
   to { opacity: 1; transform: translateY(0); }
 }
 
@@ -66,8 +66,8 @@
 
 @media (max-width: 760px) {
   :root {
-    --motion-reveal-distance: 7px;
-    --motion-reveal-duration: 360ms;
+    --motion-reveal-distance: 9px;
+    --motion-reveal-duration: 560ms;
   }
 }
 
@@ -81,4 +81,32 @@
     transition: none !important;
     will-change: auto !important;
   }
+}
+
+/* V22 — Quiet cross-document fades, introductory brand mark and pointer accent. */
+.lm-site-intro{display:none}
+.lm-cursor-dot{display:none;position:fixed;top:0;left:0;width:8px;height:8px;border-radius:50%;background:#f4ce36;z-index:9998;pointer-events:none;opacity:0;transition:opacity .18s ease;will-change:transform}
+@view-transition { navigation: auto; }
+@media(prefers-reduced-motion:no-preference){
+  ::view-transition-group(root){animation-duration:350ms;animation-timing-function:cubic-bezier(.22,.61,.36,1)}
+  ::view-transition-old(root){animation:lm-page-old 350ms ease both}
+  ::view-transition-new(root){animation:lm-page-new 350ms ease both}
+  html:not(.lm-cross-document) [data-page-entry]{animation:lm-entry .72s cubic-bezier(.22,.61,.36,1) both}
+  html.lm-intro-active:not(.lm-cross-document) [data-page-entry]{animation-delay:.58s}
+  html.lm-intro-active .lm-site-intro{display:grid;position:fixed;inset:0;place-items:center;background:#012559;z-index:10000;pointer-events:none;animation:lm-intro-exit 1.22s cubic-bezier(.22,.61,.36,1) both}
+  .lm-site-intro img{display:block;width:clamp(142px,12vw,192px);height:auto;animation:lm-intro-logo .9s cubic-bezier(.22,.61,.36,1) both}
+}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+  .lm-cursor-dot{display:block}
+  .lm-cursor-dot.is-visible{opacity:1}
+}
+@keyframes lm-intro-logo{0%{opacity:0;transform:translateY(5px)}30%,80%{opacity:1;transform:translateY(0)}100%{opacity:1;transform:translateY(0)}}
+@keyframes lm-intro-exit{0%,59%{opacity:1;visibility:visible}100%{opacity:0;visibility:hidden}}
+@keyframes lm-entry{from{opacity:.45;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}
+@keyframes lm-page-old{from{opacity:1}to{opacity:0}}
+@keyframes lm-page-new{from{opacity:0}to{opacity:1}}
+@media(prefers-reduced-motion:reduce),print{
+  .lm-site-intro,.lm-cursor-dot{display:none!important}
+  [data-page-entry]{animation:none!important;opacity:1!important;transform:none!important}
+  ::view-transition-group(root),::view-transition-old(root),::view-transition-new(root){animation-duration:0s!important;animation-delay:0s!important}
 }
