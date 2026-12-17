@@ -71,3 +71,9 @@
     #main .phone-copy > br.phone-break.fit24 {display:inline}
   }
 }
+
+@media (max-width:760px) {
+  #main .phone-copy .reading-unit {display:inline-block;max-width:100%;vertical-align:baseline}
+  #main .business-roadmap .business-roadmap-step {padding-inline:16px}
+  #main .phone-copy > br.desktop-clause {display:none}
+}
