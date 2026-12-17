@@ -1,0 +1,65 @@
+#main .phone-copy > br.phone-break {display:none}
+/* Mobile editorial breaks follow the available measure, including card padding. */
+@media(max-width:760px){
+  #main .phone-copy,
+  #main .lm-copy .lm-sentence.phone-copy {
+    container: mobile-copy / inline-size;
+    text-wrap:balance;
+    word-break:keep-all;
+    overflow-wrap:anywhere;
+    line-break:strict;
+    min-width:0;
+  }
+  #main .company-cta > div {width:100%}
+  #main .phone-copy > br:is(.lm-clause,.roadmap-copy-break,.intro-break,.copy-break) {display:none}
+  #main .journal-list :is(h2,p) {
+    word-break:keep-all;
+    overflow-wrap:anywhere;
+    text-wrap:balance;
+  }
+  #main .journal-list h2 {font-size:clamp(18px,5.1vw,20px);line-height:1.45;margin:15px 0 7px}
+  #main .journal-list p {font-size:15px;line-height:1.7}
+  #main .showroom-targets dd .lm-sentence + .lm-sentence,
+  #main .company-copy .lm-sentence + .lm-sentence {margin-top:.35em}
+  #main .business-roadmap-step p.phone-copy {line-height:1.75}
+  #main .partnership-inner > div:first-child {width:100%}
+  @container mobile-copy (min-width:12em) and (max-width:27em) {
+    #main .phone-copy > br.phone-break.fit12 {display:inline}
+  }
+  @container mobile-copy (min-width:13em) and (max-width:27em) {
+    #main .phone-copy > br.phone-break.fit13 {display:inline}
+  }
+  @container mobile-copy (min-width:14em) and (max-width:27em) {
+    #main .phone-copy > br.phone-break.fit14 {display:inline}
+  }
+  @container mobile-copy (min-width:15em) and (max-width:27em) {
+    #main .phone-copy > br.phone-break.fit15 {display:inline}
+  }
+  @container mobile-copy (min-width:16em) and (max-width:27em) {
+    #main .phone-copy > br.phone-break.fit16 {display:inline}
+  }
+  @container mobile-copy (min-width:17em) and (max-width:27em) {
+    #main .phone-copy > br.phone-break.fit17 {display:inline}
+  }
+  @container mobile-copy (min-width:18em) and (max-width:27em) {
+    #main .phone-copy > br.phone-break.fit18 {display:inline}
+  }
+  @container mobile-copy (min-width:19em) and (max-width:27em) {
+    #main .phone-copy > br.phone-break.fit19 {display:inline}
+  }
+  @container mobile-copy (min-width:20em) and (max-width:27em) {
+    #main .phone-copy > br.phone-break.fit20 {display:inline}
+  }
+  @container mobile-copy (min-width:21em) and (max-width:27em) {
+    #main .phone-copy > br.phone-break.fit21 {display:inline}
+  }
+  @container mobile-copy (min-width:22em) and (max-width:27em) {
+    #main .phone-copy > br.phone-break.fit22 {display:inline}
+  }
+  @container mobile-copy (min-width:23em) and (max-width:27em) {
+    #main .phone-copy > br.phone-break.fit23 {display:inline}
+  }
+  @container mobile-copy (min-width:24em) and (max-width:27em) {
+    #main .phone-copy > br.phone-break.fit24 {display:inline}
+  }
+}
