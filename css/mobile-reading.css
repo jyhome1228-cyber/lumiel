@@ -1,6 +1,14 @@
 #main .phone-copy > br.phone-break {display:none}
 /* Mobile editorial breaks follow the available measure, including card padding. */
 @media(max-width:760px){
+  #main .phone-copy > br.hero-copy-break {display:none}
+  #main .business-section-head > .phone-copy,
+  #main .showroom-header > .phone-copy,
+  #main .showroom-check,
+  #main .applications-head > div:first-child {width:100%}
+  #main.home .hero-lead.phone-copy {max-width:100%;width:100%}
+  #main.technology .lm-copy .lm-sentence.phone-copy + .lm-sentence {margin-top:.35em}
+
   #main .phone-copy,
   #main .lm-copy .lm-sentence.phone-copy {
     container: mobile-copy / inline-size;
