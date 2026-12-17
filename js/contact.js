@@ -1,32 +1,49 @@
 (() => {
-  'use strict';
-  const form = document.querySelector('#inquiry-form');
-  if (!form) return;
+  const panel = document.querySelector('.proposal');
+  if (!panel) return;
+  const [type, field] = panel.querySelectorAll('select');
+  const message = panel.querySelector('textarea');
+  const copy = panel.querySelector('#copy-proposal');
+  const status = panel.querySelector('#contact-status');
+  const fallback = panel.querySelector('#copy-fallback');
   const params = new URLSearchParams(location.search);
-  const types = { business: '사업 문의', technology: '기술 협력', research: '공동 연구', ir: '기업·IR 자료 요청', other: '기타·신규 산업 적용 제안' };
-  const fields = { water: '정수기 필터·수처리', marine: '선박·해양', architecture: '건축자재·기능성 표면', living: '방충망 등 생활 소재', other: '기타·신규 산업 적용 제안' };
-  const choose = (type, field) => {
-    if (Object.hasOwn(types, type)) form.elements.type.value = type;
-    if (Object.hasOwn(fields, field)) form.elements.industry.value = field;
-    const selected = [types[form.elements.type.value], fields[form.elements.industry.value]].filter(Boolean);
-    let context = document.querySelector('.inquiry-context');
-    if (!selected.length) { if (context) context.remove(); return; }
-    if (!context) {
-      context = document.createElement('p');
-      context.className = 'inquiry-context';
-      context.setAttribute('aria-live','polite');
-      document.querySelector('.contact-availability').prepend(context);
-    }
-    context.textContent = '선택한 문의: ' + selected.join(' · ');
+  type.value = params.get('type') || '';
+  field.value = params.get('field') || '';
+  if (type.selectedIndex < 0) type.selectedIndex = 0;
+  if (field.selectedIndex < 0) field.selectedIndex = 0;
+  const reset = () => {
+    status.textContent = '';
+    fallback.hidden = true;
+    fallback.value = '';
   };
-  choose(params.get('type'), params.get('field'));
+  panel.addEventListener('input', reset);
   document.querySelectorAll('[data-inquiry-type]').forEach(link => {
     link.addEventListener('click', event => {
-      if (!event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) choose(link.dataset.inquiryType, form.elements.industry.value);
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      type.value = link.dataset.inquiryType;
+      reset();
     });
   });
-  form.addEventListener('submit', event => {
-    event.preventDefault();
-    document.querySelector('#contact-status').textContent = '현재 온라인 문의 접수를 운영하지 않습니다. 문의가 전송되지 않았습니다.';
+  copy.hidden = false;
+  copy.addEventListener('click', async () => {
+    reset();
+    if (!message.value.trim()) {
+      status.textContent = '제안 내용을 먼저 작성해 주세요.';
+      message.focus();
+      return;
+    }
+    const text = [type.value && '문의 유형  ' + type.selectedOptions[0].text,
+      field.value && '관심 분야  ' + field.selectedOptions[0].text,
+      message.value.trim()].filter(Boolean).join('\n');
+    try {
+      await navigator.clipboard.writeText(text);
+      status.textContent = '복사했습니다. 온라인 접수는 준비 중입니다.';
+    } catch {
+      fallback.value = text;
+      fallback.hidden = false;
+      fallback.focus();
+      fallback.select();
+      status.textContent = '아래 내용을 직접 복사해 주세요.';
+    }
   });
 })();

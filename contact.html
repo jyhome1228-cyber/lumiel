@@ -16,7 +16,7 @@
 <link rel="stylesheet" href="css/visuals.css?v=13">
 <link rel="stylesheet" href="css/motion.css?v=09">
 <link rel="icon" href="assets/icons/favicon.svg?v=16" type="image/svg+xml">
-<script defer src="js/common.js"></script><script defer src="js/motion.js?v=09"></script><script defer src="js/navigation.js"></script><script defer src="js/section-navigation.js?v=16"></script><script defer src="js/contact.js?v=18"></script><link rel="canonical" href="https://jyhome1228-cyber.github.io/lumiel/contact.html">
+<script defer src="js/common.js"></script><script defer src="js/motion.js?v=09"></script><script defer src="js/navigation.js"></script><script defer src="js/section-navigation.js?v=16"></script><script defer src="js/contact.js?v=19"></script><link rel="canonical" href="https://jyhome1228-cyber.github.io/lumiel/contact.html">
 <meta name="robots" content="index,follow">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="LUMIEL">
@@ -35,6 +35,7 @@
 <link rel="stylesheet" href="css/editorial-v14.css?v=14">
 <link rel="stylesheet" href="css/site-navigation-v16.css?v=17">
 <link rel="stylesheet" href="css/contact-partnership-v18.css?v=18">
+<link rel="stylesheet" href="css/contact-draft.css?v=19">
 </head>
 <body id="top">
 <a class="skip" href="#main">본문 바로가기</a><header class="header"><div class="wrap nav">
@@ -62,19 +63,20 @@
     </div>
   </section>
   <section id="inquiry-form-area" class="contact-section section" aria-labelledby="inquiry-heading"><div class="wrap contact-grid" data-reveal-group>
-    <aside data-reveal><p class="eyebrow">Your Inquiry</p><h2 id="inquiry-heading">어떤 분야의 제안이든 환영합니다.</h2><p>아직 구체화되지 않은 아이디어도 괜찮습니다. 어떤 제품과 환경에 기술을 적용하고 싶은지 알려주시면, 협력 가능성을 함께 검토하겠습니다.</p>
+    <aside data-reveal><p class="eyebrow">Your Inquiry</p><h2 id="inquiry-heading">어떤 분야의 제안이든 환영합니다.</h2><p>아직 구체화되지 않은 아이디어도 괜찮습니다.<br>어떤 제품과 환경에 기술을 적용하고 싶은지 알려주시면,<br>협력 가능성을 함께 검토하겠습니다.</p>
       <dl class="contact-brief"><div><dt>적용을 고려하는 산업·제품</dt><dd>선박·해양, 수처리, 건축 외 새로운 산업 분야와 제품도 환영합니다.</dd></div><div><dt>해결하고 싶은 문제</dt><dd>사용 환경, 소재 특성, 필요한 표면 기능 또는 개선 과제</dd></div><div><dt>원하는 협력 방향</dt><dd>소재 적용 검토, 공동 연구·개발, 시험 평가 및 사업 협력</dd></div></dl>
     </aside>
-    <div class="contact-panel" data-reveal>
-      <div class="contact-availability"><span class="contact-badge">문의 안내</span><h3>새로운 협력 제안을 기다립니다.</h3><p class="contact-status" id="contact-status" role="status">공식 문의 이메일과 온라인 접수 창구를 준비하고 있습니다. 접수 서비스가 개설되면 이 페이지에서 안내하겠습니다.</p></div>
-      <details class="inquiry-preview"><summary>문의 항목 확인하기</summary><p class="contact-preview-note">접수에 필요한 정보의 미리보기입니다. 현재 입력과 전송은 지원하지 않습니다.</p>
-        <form id="inquiry-form" autocomplete="off"><fieldset disabled><legend class="sr-only">문의 정보 미리보기</legend><div class="form-grid">
-          <label class="field full">문의 유형 <span>*</span><select name="type" required><option value="">선택해주세요</option><option value="business">사업 문의</option><option value="technology">기술 협력</option><option value="research">공동 연구</option><option value="ir">기업·IR 자료 요청</option><option value="other">기타·신규 산업 적용 제안</option></select></label>
-          <label class="field">기업 및 기관명 <span>*</span><input name="organization" maxlength="100" required></label><label class="field">담당자명 <span>*</span><input name="name" maxlength="80" required></label><label class="field">이메일 <span>*</span><input name="email" type="email" maxlength="254" required></label><label class="field">연락처 (선택)<input name="phone" type="tel" maxlength="40"></label>
-          <label class="field full">관심 분야<select name="industry"><option value="">선택해주세요</option><option value="water">정수기 필터·수처리</option><option value="marine">선박·해양</option><option value="architecture">건축자재·기능성 표면</option><option value="living">방충망 등 생활 소재</option><option>기타</option></select></label>
-          <label class="field full">문의 내용 <span>*</span><textarea name="message" rows="6" maxlength="3000" required></textarea></label>
-        </div><p class="contact-note">개인정보 처리 안내 및 동의 절차는 접수 서비스 개시 전에 제공됩니다.</p><button class="button dark" type="submit" disabled>문의 접수 준비 중</button></fieldset></form>
-      </details>
+    <div class="contact-panel proposal" data-reveal>
+      <div class="proposal-head"><h3>협력 제안 작성</h3><span>온라인 접수 준비 중</span></div>
+      <p id="draft-info">작성한 내용은 전송되거나 저장되지 않습니다.<br>페이지를 떠나기 전에 복사해 두세요.</p>
+      <div id="inquiry-form" aria-describedby="draft-info">
+        <label class="field">문의 유형<select name="type"><option value="">선택해 주세요</option><option value="business">사업 문의</option><option value="technology">기술 협력</option><option value="research">공동 연구</option><option value="ir">기업·IR 자료 요청</option><option value="other">기타·신규 산업 적용 제안</option></select></label>
+        <label class="field">관심 분야<select name="industry"><option value="">선택해 주세요</option><option value="water">정수기 필터·수처리</option><option value="marine">선박·해양</option><option value="architecture">건축자재·기능성 표면</option><option value="living">방충망 등 생활 소재</option><option value="other">기타</option></select></label>
+        <label class="field full">제안 내용<textarea rows="5" maxlength="3000" autocomplete="off" placeholder="적용할 제품과 사용 환경, 해결하고 싶은 문제를 적어 주세요."></textarea></label>
+      </div>
+      <div class="proposal-end"><span id="contact-status" role="status"></span><button type="button" class="button dark" id="copy-proposal" hidden>제안 내용 복사</button></div>
+      <textarea id="copy-fallback" aria-label="복사할 제안 내용" readonly hidden></textarea>
+      <noscript>작성한 내용을 직접 선택해 복사해 주세요.</noscript>
     </div>
   </div></section>
   <section id="ir-request" class="wrap section contact-ir" aria-labelledby="ir-heading" data-reveal-group><div data-reveal><p class="eyebrow">Investor Relations</p><h2 id="ir-heading">기업 및 IR 자료 안내</h2></div><div class="contact-ir-copy" data-reveal><p class="contact-ir-lead">루미엘의 기업 및 연구개발 방향에 관심 있는 기관과 관계자를 환영합니다.</p><p>자료 요청 시 소속 기관, 이용 목적, 관심 사업 분야를 알려주세요. 공개 가능한 범위의 자료를 안내할 예정입니다.</p><p class="contact-ir-note">자료 요청은 공식 문의 창구 개설 후 이용할 수 있습니다.</p></div></section>

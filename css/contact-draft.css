@@ -1,0 +1,18 @@
+.contact-page .contact-grid>aside>p:not(.eyebrow){max-width:none;word-break:keep-all}
+.contact-page .proposal{padding:clamp(22px,3vw,40px);border:0;border-top:2px solid var(--navy);border-radius:0;min-width:0;word-break:keep-all}
+.proposal-head,.proposal-end{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.proposal-head h3{margin:0;color:var(--navy);font-size:23px}
+.proposal-head span,.proposal-end span{font-size:13px;color:var(--navy);font-weight:550}
+.proposal-head span:before{content:"";display:inline-block;width:6px;height:6px;background:var(--accent);border-radius:50%;margin:0 7px 2px 0}
+.proposal #draft-info{font-size:15px;line-height:1.7;color:var(--muted);margin:12px 0 24px}
+.proposal #inquiry-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.proposal .field{min-width:0;color:var(--navy)}
+.proposal .field select,.proposal .field textarea,.proposal #copy-fallback{font-size:16px;border-radius:2px;padding:12px;line-height:1.55}
+.proposal .field :focus{outline:1px solid var(--navy);outline-offset:0}
+.proposal .field textarea::placeholder{color:#637489}
+.proposal-end{margin-top:20px}
+.proposal-end button{margin-left:auto}
+.proposal [hidden]{display:none}
+.proposal #copy-fallback{width:100%;margin-top:12px}
+@media(max-width:1050px){.contact-page .contact-grid{grid-template-columns:1fr}}
+@media(max-width:600px){.proposal #inquiry-form{grid-template-columns:1fr}.proposal-end button{width:100%}.proposal-end span:empty{display:none}.proposal-head{gap:4px 14px}.contact-page #inquiry-heading+p{font-size:15px}}
