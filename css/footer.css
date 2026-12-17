@@ -8,8 +8,8 @@
 .footer-brand > p { color: #dce6ff; margin-bottom: 0; font-size: 14px; }
 .footer-business { margin: 22px 0 0; font-size: 13px; }
 .footer-business div { display: flex; gap: 12px; margin: 5px 0; }
-.footer-business dt { min-width: 44px; color: #dce6ff; }
-.footer-business dd { margin: 0; }
+.footer-business dt { flex: 0 0 88px; color: #dce6ff; white-space: nowrap; }
+.footer-business dd { margin: 0; min-width: 0; line-height: 1.6; overflow-wrap: anywhere; word-break: keep-all; }
 .footer-nav { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 24px; align-content: start; font-size: 14px; padding-top: 4px; }
 .footer-nav a { width: fit-content; min-height: 28px; }
 .footer-contact { padding-top: 4px; }
