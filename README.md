@@ -2,7 +2,7 @@
 
 Corporate site for LUMIEL, introducing visible-light photocatalyst based functional-material research across purifier filters, water treatment, marine coatings and building surfaces.
 
-Live: https://jyhome1228-cyber.github.io/lumiel/
+Live: https://lumieltech.com/
 
 Plain HTML, CSS and JavaScript. No framework, build step or runtime package dependencies. GitHub Pages publishes the `main` branch from the repository root.
 
