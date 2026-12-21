@@ -1,0 +1,66 @@
+name: Refresh Lumiel magazine RSS
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'news.html'
+      - 'magazine-*.html'
+      - 'rss.xml'
+      - 'tools/generate_rss.py'
+      - '.github/workflows/magazine-rss.yml'
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: lumiel-magazine-rss
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Test and regenerate
+        run: |
+          python3 tools/generate_rss.py --self-test
+          python3 tools/generate_rss.py
+          python3 tools/generate_rss.py --check
+      - name: Publish changed RSS and request Pages build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if ! git diff --quiet -- rss.xml; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add rss.xml
+            git commit -m "Refresh Lumiel magazine RSS"
+            git push origin HEAD:main
+            gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
+          fi
+      - name: Verify published RSS
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import time
+          import urllib.request
+          import xml.etree.ElementTree as ET
+          for attempt in range(20):
+              try:
+                  req = urllib.request.Request("https://lumieltech.com/rss.xml", headers={"Cache-Control": "no-cache"})
+                  with urllib.request.urlopen(req, timeout=15) as response:
+                      data = response.read()
+                      if response.status != 200 or data != Path("rss.xml").read_bytes():
+                          raise ValueError("Live feed differs from generated RSS")
+                  print(len(ET.fromstring(data).findall("channel/item")), "live RSS items verified")
+                  break
+              except (OSError, ValueError, ET.ParseError) as err:
+                  print("Waiting for Pages:", err, flush=True)
+                  if attempt == 19:
+                      raise
+                  time.sleep(15)
+          PY
