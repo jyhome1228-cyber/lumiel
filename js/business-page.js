@@ -1,4 +1,4 @@
-/* Business-only location indicator and one-shot roadmap motion. */
+/* Business-only location indicator. */
 (() => {
   'use strict';
   const nav = document.querySelector('.industry-location-nav');
@@ -44,13 +44,5 @@
       update();
     }
   }
-  const roadmap = document.querySelector('.business-roadmap');
-  if (!roadmap || !('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  const observer = new IntersectionObserver(entries => {
-    if (entries.some(entry => entry.isIntersecting)) {
-      roadmap.classList.add('is-playing');
-      observer.disconnect();
-    }
-  }, {threshold:0.12});
-  observer.observe(roadmap);
+
 })();

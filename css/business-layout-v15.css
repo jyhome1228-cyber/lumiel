@@ -82,7 +82,7 @@
 @media print{.industry-location-nav{display:none}.industry-layout{display:block}.business-roadmap-step{break-inside:avoid}}
 
 /* Compact partnership call-to-action, kept outside the section-navigation tabs. */
-.business-page .business-nav{--section-nav-count:3}
+.business-page .business-nav{--section-nav-count:2}
 .business-page .business-partnership{padding-block:clamp(28px,3vw,44px);background:var(--white);color:var(--ink)}
 .business-partnership-banner{display:flex;align-items:center;justify-content:space-between;gap:24px;background:var(--blue-dark);color:var(--white);padding:25px 32px;border-radius:3px}
 .business-partnership-banner>div{min-width:0}

@@ -1,6 +1,6 @@
 # V06 Industry page polish
 
-- Business follows the approved four-part structure: overview, industry applications, expansion, partnership.
+- Business uses overview, industry applications and partnership; the former expansion section was removed at the client's request.
 - Marine photo and content switch sides on wide screens, while all industries keep photo first on mobile.
 - All three application areas now show a consistent, concise **review flow**: substrate, usage environment, and verification focus.
 - The captions identify illustrations as application concepts rather than verified real products or case studies.

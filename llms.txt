@@ -5,7 +5,7 @@
 ## Official resources
 - [Home](https://lumieltech.com/): Company overview and research scope.
 - [Technology](https://lumieltech.com/technology.html): Photocatalytic mechanism, initial biofilm inhibition research, evaluation context and FAQ.
-- [Applications](https://lumieltech.com/business.html): Marine coatings, water treatment, architectural surfaces and collaboration plans.
+- [Applications](https://lumieltech.com/business.html): Marine coatings, water treatment, architectural surfaces and technical inquiries.
 - [Company](https://lumieltech.com/company.html): Company introduction.
 - [Contact](https://lumieltech.com/contact.html): Research, business and IR inquiries.
 - [Magazine](https://lumieltech.com/news.html): Educational articles.
