@@ -1,0 +1,29 @@
+# LUMIEL (루미엘)
+
+> Korean functional materials R&D company developing visible-light-responsive photocatalytic materials for marine antifouling. Water filtration and architectural coatings are research directions; commercial availability, field performance and safety are not established by these pages.
+
+## Official resources
+- [Home](https://lumieltech.com/): Company overview and research scope.
+- [Technology](https://lumieltech.com/technology.html): Photocatalytic mechanism, initial biofilm inhibition research, evaluation context and FAQ.
+- [Applications](https://lumieltech.com/business.html): Marine coatings, water treatment, architectural surfaces and collaboration plans.
+- [Company](https://lumieltech.com/company.html): Company introduction.
+- [Contact](https://lumieltech.com/contact.html): Research, business and IR inquiries.
+- [Magazine](https://lumieltech.com/news.html): Educational articles.
+- [광촉매 코팅과 자가세정 유리](https://lumieltech.com/magazine-rain.html)
+- [광촉매의 작동 원리](https://lumieltech.com/magazine-light.html)
+- [광촉매 정수기 필터 설계](https://lumieltech.com/magazine-filter.html)
+- [기능성 방충망 표면 코팅](https://lumieltech.com/magazine-mesh.html)
+- [광촉매 수처리와 접촉 시간](https://lumieltech.com/magazine-flow.html)
+- [투명 기능성 코팅](https://lumieltech.com/magazine-finish.html)
+- [선박 방오와 바이오필름](https://lumieltech.com/magazine-harbor.html)
+- [광촉매 소재 시험 결과 해석](https://lumieltech.com/magazine-comparison.html)
+- [광촉매 코팅 내후성](https://lumieltech.com/magazine-weather.html)
+
+## Terminology
+- 한국어: 가시광 반응형 광촉매, 선박 방오 소재, 바이오필름 억제, 정수기 필터, 기능성 코팅
+- English: visible-light-responsive photocatalyst, marine antifouling materials, biofilm inhibition, water filtration, functional coatings
+- 中文: 可见光响应光催化剂、船舶防污材料、生物膜抑制、水处理过滤、功能性涂层
+
+## Discovery
+- [Sitemap](https://lumieltech.com/sitemap.xml)
+- [RSS](https://lumieltech.com/rss.xml)
