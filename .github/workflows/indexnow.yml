@@ -1,0 +1,30 @@
+name: Notify IndexNow after Lumiel deployment
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '**/*.html'
+      - 'assets/**'
+      - 'js/**'
+      - 'css/**'
+      - 'sitemap.xml'
+      - 'robots.txt'
+      - 'tools/indexnow_notify.py'
+      - '.github/workflows/indexnow.yml'
+      - 'e9dfd51df56349bf3f1c83dff4ad6f77.txt'
+permissions:
+  contents: read
+concurrency:
+  group: lumiel-indexnow
+  cancel-in-progress: true
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Verify deployed pages and submit changed URLs
+        run: python3 tools/indexnow_notify.py
