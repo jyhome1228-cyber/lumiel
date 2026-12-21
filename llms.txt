@@ -27,3 +27,23 @@
 ## Discovery
 - [Sitemap](https://lumieltech.com/sitemap.xml)
 - [RSS](https://lumieltech.com/rss.xml)
+
+## Multilingual technical resources (Korean, English, Simplified Chinese)
+- [루미엘의 가시광 광촉매 소재 기술](https://lumieltech.com/ko/research/overview/): 한국어
+- [LUMIEL visible-light photocatalytic materials](https://lumieltech.com/en/research/overview/): English
+- [LUMIEL 可见光响应光催化材料技术](https://lumieltech.com/zh/research/overview/): 简体中文
+- [선박 방오 소재와 바이오필름 억제 연구](https://lumieltech.com/ko/research/marine-antifouling/): 한국어
+- [Photocatalytic marine antifouling materials and biofilm inhibition](https://lumieltech.com/en/research/marine-antifouling/): English
+- [船舶光催化防污材料与生物膜抑制研究](https://lumieltech.com/zh/research/marine-antifouling/): 简体中文
+- [가시광 반응형 광촉매의 원리](https://lumieltech.com/ko/research/photocatalyst/): 한국어
+- [How visible-light-responsive photocatalysts work](https://lumieltech.com/en/research/photocatalyst/): English
+- [可见光响应光催化剂的工作原理](https://lumieltech.com/zh/research/photocatalyst/): 简体中文
+- [광촉매 정수기 필터와 수처리 소재 연구](https://lumieltech.com/ko/research/water-filtration/): 한국어
+- [Photocatalytic water filtration and treatment materials](https://lumieltech.com/en/research/water-filtration/): English
+- [光催化净水滤芯与水处理材料研究](https://lumieltech.com/zh/research/water-filtration/): 简体中文
+- [건축용 광촉매 코팅과 기능성 표면 소재](https://lumieltech.com/ko/research/functional-coatings/): 한국어
+- [Photocatalytic architectural coatings and functional surfaces](https://lumieltech.com/en/research/functional-coatings/): English
+- [建筑光催化涂层与功能表面材料](https://lumieltech.com/zh/research/functional-coatings/): 简体中文
+- [광촉매 방오 소재 평가 결과와 검증 조건](https://lumieltech.com/ko/research/evaluation/): 한국어
+- [Photocatalytic antifouling material evaluation and limitations](https://lumieltech.com/en/research/evaluation/): English
+- [光催化防污材料评价结果与验证条件](https://lumieltech.com/zh/research/evaluation/): 简体中文
